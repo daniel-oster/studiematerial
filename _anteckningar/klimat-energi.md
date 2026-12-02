@@ -2,7 +2,7 @@
 
 Det här syns inte på sidan. Det är en överlämning till den som bygger vidare.
 
-Version 2, 2026-12-02 (version 1 byggdes bara från lärarens lista, version 2 lägger in Sarahs egna uppgifter).
+Version 3, 2026-12-02 (v1: lärarens lista, v2: Sarahs egna uppgifter, v3: jämförelse mot bokens sidor).
 
 ## Vad det är
 
@@ -19,7 +19,8 @@ Repot är publikt, så originalfilerna ligger inte här. De var:
 - Lärarens lista "Att kunna inför provet ht-26: Klimat och energi" (punkt 1–8 och "mer än godkänt").
 - Sarahs uppgift **Energikällor** (boken s. 87–94): hon valde **vindkraft** och **fossila bränslen**. Nio frågor: förnybar/fossilfri, hur fungerar, energiomvandling, fördelar/nackdelar, andel av Sveriges el, miljöpåverkan, lagring och leveranssäkerhet, resurser och återvinning, framtid.
 - Sarahs inlämning **Klimatförändringar** (boken s. 64–81, frågorna 1–14 på s. 276, plus avslutande delen A, B, FN och C).
-- **Bokens text har inte funnits med.** Frågornas ordalydelse på s. 276 är okänd, så rubrikerna på K34–K47 är gjorda utifrån Sarahs svar och kan skilja sig från boken (fråga 9 om tröskeleffekter är särskilt osäker). Övrigt innehåll bygger på listan och vanlig kunskap i Naturkunskap 1b.
+- **Bokens sidor 75–80 och 87–93** (foton) har jämförts med texten. Bokens exempel och siffror är inbyggda och markerade "boken" eller "Exempel i boken" (t.ex. tippningspunkterna albedo/Amazonas/metan, konsumtionsutsläpp 8 → 4 → 1 ton, UNEP 3 grader, SMR och kärnkraftsbeslutet 2023, Fukushima, Mexikanska golfen 2010, fjällräv, koalor, Himalayas glaciärer). **Saknas:** s. 64–74 (orsaker), 81–86, 94 samt frågorna på s. 276. Rubrikerna på K34–K47 är därför fortfarande gjorda utifrån Sarahs svar.
+- Rättningar efter bokens text: solen ger jorden lika mycket energi på **två timmar** som vi använder på ett år (stod en timme), Arktis värms **mer än dubbelt så fort** (stod flera gånger), Island är det enda landet med helt förnybar el (stod "nästan all värme"), fråga 9 gäller **tippningspunkter** (boken har tre exempel).
 - Lärarens filmklipp är länkade i en utfällbar ruta i början (Sliplay kräver skolinloggning).
 
 ## Struktur
@@ -68,4 +69,4 @@ Samma CSS och skript som statsskick-sidan, kopierade in i den fristående filen.
 node _verktyg/sida-till-pdf/render.js sarah/klimat-energi/studiematerial/index.html sarah/klimat-energi/studiematerial/klimat-och-energi.pdf
 ```
 
-49 sidor. "Kvällen före" ryms på en sida. Intro-rutorna i del 2 och 6 och filmrutan döljs i PDF:en så att första kortet ryms på samma sida som delrubriken. Efter ändringar i texten: kontrollera att kvällen före fortfarande ryms på en sida och att inget kort blivit för högt.
+53 sidor. "Kvällen före" ryms på en sida. Intro-rutorna i del 2 och 6 och filmrutan döljs i PDF:en, och första kortet i del 2 och 6 får delas mellan sidor, så att delrubriken inte står ensam på en sida. Efter ändringar i texten: kontrollera att kvällen före fortfarande ryms på en sida och att inget kort blivit för högt.
