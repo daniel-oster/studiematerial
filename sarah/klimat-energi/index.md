@@ -3,7 +3,7 @@ title: Klimat och energi
 id: sarah-klimat-energi
 child: sarah
 subject: Naturkunskap 1b
-test_date: vecka 49–50
+test_date: måndag 7/12
 order: 3
 description: "Kapitel 3 i boken: växthuseffekten, konsekvenser, åtgärder och energikällor. Studiematerialet inför provet."
 ---
