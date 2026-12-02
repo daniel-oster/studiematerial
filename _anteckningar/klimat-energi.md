@@ -2,7 +2,7 @@
 
 Det här syns inte på sidan. Det är en överlämning till den som bygger vidare.
 
-Version 3, 2026-12-02 (v1: lärarens lista, v2: Sarahs egna uppgifter, v3: jämförelse mot bokens sidor).
+Version 4, 2026-12-02 (v1: lärarens lista, v2: Sarahs egna uppgifter, v3–v4: jämförelse mot bokens sidor).
 
 ## Vad det är
 
@@ -19,8 +19,8 @@ Repot är publikt, så originalfilerna ligger inte här. De var:
 - Lärarens lista "Att kunna inför provet ht-26: Klimat och energi" (punkt 1–8 och "mer än godkänt").
 - Sarahs uppgift **Energikällor** (boken s. 87–94): hon valde **vindkraft** och **fossila bränslen**. Nio frågor: förnybar/fossilfri, hur fungerar, energiomvandling, fördelar/nackdelar, andel av Sveriges el, miljöpåverkan, lagring och leveranssäkerhet, resurser och återvinning, framtid.
 - Sarahs inlämning **Klimatförändringar** (boken s. 64–81, frågorna 1–14 på s. 276, plus avslutande delen A, B, FN och C).
-- **Bokens sidor 75–80 och 87–93** (foton) har jämförts med texten. Bokens exempel och siffror är inbyggda och markerade "boken" eller "Exempel i boken" (t.ex. tippningspunkterna albedo/Amazonas/metan, konsumtionsutsläpp 8 → 4 → 1 ton, UNEP 3 grader, SMR och kärnkraftsbeslutet 2023, Fukushima, Mexikanska golfen 2010, fjällräv, koalor, Himalayas glaciärer). **Saknas:** s. 64–74 (orsaker), 81–86, 94 samt frågorna på s. 276. Rubrikerna på K34–K47 är därför fortfarande gjorda utifrån Sarahs svar.
-- Rättningar efter bokens text: solen ger jorden lika mycket energi på **två timmar** som vi använder på ett år (stod en timme), Arktis värms **mer än dubbelt så fort** (stod flera gånger), Island är det enda landet med helt förnybar el (stod "nästan all värme"), fråga 9 gäller **tippningspunkter** (boken har tre exempel).
+- **Bokens sidor 64–80 och 87–93** (foton) har jämförts med texten. Bokens exempel och siffror är inbyggda och markerade "boken" eller "Exempel i boken". **Saknas:** s. 81–86 och 94 samt frågorna på s. 276. Rubrikerna på inlämningens fråga 1–14 är därför fortfarande gjorda utifrån Sarahs svar.
+- Rättningar efter bokens text: utan växthuseffekten ca **35 grader** kallare (inte −18/+15), 2024 var **1,6 °C** över förindustriell tid, metan fångar cirka **30 gånger** mer värme **per molekyl**, haven har tagit upp ca **en fjärdedel** av koldioxiden, solen ger jorden lika mycket energi på **två timmar** som vi använder på ett år, Arktis värms **mer än dubbelt så fort**, Sverige var **+2,2 °C** 2024, Island är enda landet med helt förnybar el, fråga 9 gäller **tippningspunkter**. Sarahs svar på fråga 1 (växthuset) stämmer med boken. Nytt kort om IPCC:s tre scenarier.
 - Lärarens filmklipp är länkade i en utfällbar ruta i början (Sliplay kräver skolinloggning).
 
 ## Struktur
@@ -28,7 +28,7 @@ Repot är publikt, så originalfilerna ligger inte här. De var:
 | Del | id | Källa | Kort |
 |---|---|---|---|
 | 1 Växthuseffekten | `#del1` | lärarens punkt 1–2 | K1–K5 |
-| 2 Konsekvenser | `#del2` | punkt 3 | K6–K8 |
+| 2 Konsekvenser | `#del2` | punkt 3, bokens IPCC-scenarier | K6–K9 |
 | 3 Åtgärder | `#del3` | punkt 4 | K9–K12 |
 | 4 Energi: grunden | `#del4` | punkt 5–6 | K13–K15 |
 | 5 De olika energikällorna | `#del5` | punkt 7, boken s. 87–94 | K16–K24 |
@@ -38,7 +38,7 @@ Repot är publikt, så originalfilerna ligger inte här. De var:
 | 9 Begrepp | `#del9` | – | 52 st, `b-<ord>` |
 | Kvällen före | `#kvallen` | – | – |
 
-Korten numreras automatiskt per del i ordning (K1, K2 …).
+Korten numreras automatiskt i ordning (K1, K2 …), så intervallen i tabellen flyttar sig när kort läggs till. Räkna inte med exakta K-nummer.
 
 ## Pedagogiska val
 
@@ -69,4 +69,4 @@ Samma CSS och skript som statsskick-sidan, kopierade in i den fristående filen.
 node _verktyg/sida-till-pdf/render.js sarah/klimat-energi/studiematerial/index.html sarah/klimat-energi/studiematerial/klimat-och-energi.pdf
 ```
 
-53 sidor. "Kvällen före" ryms på en sida. Intro-rutorna i del 2 och 6 och filmrutan döljs i PDF:en, och första kortet i del 2 och 6 får delas mellan sidor, så att delrubriken inte står ensam på en sida. Efter ändringar i texten: kontrollera att kvällen före fortfarande ryms på en sida och att inget kort blivit för högt.
+54 sidor. "Kvällen före" ryms på en sida. Intro-rutorna i del 2 och 6 och filmrutan döljs i PDF:en, och första kortet i del 2 och 6 får delas mellan sidor, så att delrubriken inte står ensam på en sida. Efter ändringar i texten: kontrollera att kvällen före fortfarande ryms på en sida och att inget kort blivit för högt.
