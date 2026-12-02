@@ -1,0 +1,952 @@
+---
+layout: null
+title: Olika sidor av språket
+id: sarah-sprak-studiematerial
+child: sarah
+parent: sarah-sprak
+subject: Svenska · Olika sidor av språket
+order: 1
+description: Svar på E-nivå och högre nivå, minnesknep, begrepp och förhörsläge inför provet om språkets olika sidor.
+kind: Studiematerial
+pdf: olika-sidor-av-spraket.pdf
+open_label: Läs och förhör
+---
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Olika sidor av språket</title>
+<meta name="description" content="Plugga inför provet om språkets olika sidor: idiolekt, dialekt, sociolekt, kronolekt, slang, prestige och digitalt språk. E-svar, högre nivå, minnesknep och förhör.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Familjen+Grotesk:wght@400;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<style>
+/* Layout: en läskolumn, samma familj som systersidorna om ekologi. Varje del har en egen accent,
+   E-svaret står öppet, högre nivå fälls ut, och trafikljusen följer med mellan Läs och Förhör. */
+:root{
+  --paper:#F2F5F1; --surface:#FBFCFA; --ink:#16302B; --muted:#53685F; --line:#D5DFD9;
+  --water:#1A6370; --water-soft:#DAEAEB; --moss:#46702F; --moss-soft:#E2ECD9;
+  --plum:#6B3F7A; --plum-soft:#EFE5F2; --rust:#8F431A; --rust-soft:#F6E7DC;
+  --marker:#F6DC6E; --marker-soft:#FBF2C9; --stone-soft:#E4E8E4; --warn:#A23B22; --warn-soft:#F8E6E0;
+  --go:#2E8A4F; --wait:#B98606; --stop:#B8432F; --on-acc:#F2F5F1;
+  --f-display:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Literata",Georgia,"Times New Roman",serif;
+  --f-hand:"Caveat","Segoe Print","Bradley Hand",cursive;
+  --acc:var(--water); --acc-soft:var(--water-soft);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0D1618; --surface:#132124; --ink:#E0EAE5; --muted:#99AEA7; --line:#283B3E;
+    --water:#74C3CA; --water-soft:#1A3337; --moss:#A6C988; --moss-soft:#1E3021;
+    --plum:#D2AEDF; --plum-soft:#2B2031; --rust:#EBA57E; --rust-soft:#2E2019;
+    --marker:rgba(219,176,52,.38); --marker-soft:rgba(219,176,52,.13); --stone-soft:#22302F; --warn:#F09A84; --warn-soft:#33201B;
+    --go:#7FCB95; --wait:#E8C25A; --stop:#F0907A; --on-acc:#0D1618; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0D1618; --surface:#132124; --ink:#E0EAE5; --muted:#99AEA7; --line:#283B3E;
+  --water:#74C3CA; --water-soft:#1A3337; --moss:#A6C988; --moss-soft:#1E3021;
+  --plum:#D2AEDF; --plum-soft:#2B2031; --rust:#EBA57E; --rust-soft:#2E2019;
+  --marker:rgba(219,176,52,.38); --marker-soft:rgba(219,176,52,.13); --stone-soft:#22302F; --warn:#F09A84; --warn-soft:#33201B;
+  --go:#7FCB95; --wait:#E8C25A; --stop:#F0907A; --on-acc:#0D1618; color-scheme:dark;
+}
+@media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
+/* Grundregler som artefaktskalet annars ger, så att filen fungerar fristående (GitHub Pages) */
+[hidden]{display:none!important}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+.inner{max-width:44rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;line-height:1.15}
+a{color:var(--water)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--water);outline-offset:2px;border-radius:6px}
+b,strong{font-weight:700}
+.muted{color:var(--muted)} .small{font-size:.9rem}
+svg.defs{position:absolute;width:0;height:0;overflow:hidden}
+mark{color:inherit;background:linear-gradient(transparent 38%,var(--marker) 38%,var(--marker) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .12em}
+
+/* Delarnas accenter */
+#del1{--acc:var(--moss);--acc-soft:var(--moss-soft)}
+#del2{--acc:var(--water);--acc-soft:var(--water-soft)}
+#del3{--acc:var(--rust);--acc-soft:var(--rust-soft)}
+#del4{--acc:var(--moss);--acc-soft:var(--moss-soft)}
+#del5{--acc:var(--plum);--acc-soft:var(--plum-soft)}
+#begrepp{--acc:var(--muted);--acc-soft:var(--stone-soft)}
+#kvallen{--acc:var(--ink);--acc-soft:var(--marker-soft)}
+
+/* Topbar */
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.topbar .inner{display:flex;flex-direction:column;gap:.5rem;padding-block:.55rem}
+.toprow{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.crumbs-sm{display:flex;align-items:center;gap:.35rem}
+.crumbs-sm a{color:inherit;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.15rem .6rem;font-weight:600}
+.crumbs-sm span{color:var(--muted);font-weight:400}
+.brand{color:inherit;text-decoration:none;font-family:var(--f-display);font-weight:700;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.seg{display:flex;background:var(--stone-soft);border-radius:999px;padding:3px;flex-shrink:0}
+.seg button{border:0;background:transparent;font-family:var(--f-display);font-weight:600;font-size:.95rem;padding:.4rem 1rem;border-radius:999px;cursor:pointer;min-height:36px}
+.seg button[aria-pressed="true"]{background:var(--water);color:var(--on-acc)}
+.partnav{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;margin-inline:-4px;padding-inline:4px}
+.partnav::-webkit-scrollbar{display:none}
+.partnav a{flex-shrink:0;text-decoration:none;font-family:var(--f-display);font-size:.85rem;color:var(--ink);border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.25rem .7rem;white-space:nowrap}
+.partnav a b{color:var(--water);margin-right:.3rem;font-variant-numeric:tabular-nums}
+.partnav a.on{background:var(--water);border-color:var(--water);color:var(--on-acc)}
+.partnav a.on b{color:var(--on-acc)}
+
+/* Hero */
+.hero{padding-block:2.25rem 1rem}
+.eyebrow{font-family:var(--f-display);font-weight:700;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin:0}
+.hero .eyebrow{color:var(--water)}
+.hero h1{font-size:clamp(2.1rem,8vw,3.1rem);margin:.4rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--moss)}
+.lead{font-size:1.08rem;margin:0 0 1.25rem}
+.howto{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.5rem;font-size:.95rem}
+.howto li{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.4rem}
+.howto li::before{content:"✓";font-family:var(--f-display);font-weight:700;color:var(--moss)}
+.levels{display:grid;gap:.6rem;margin:0 0 1.75rem}
+@media (min-width:600px){.levels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.levels div{border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;background:var(--surface);font-size:.92rem;line-height:1.45}
+.levels .tag,.levels .hand{display:inline-block;margin-bottom:.25rem}
+
+/* Lampräknare */
+.tally{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:.9rem 1rem;margin:0 0 2rem;display:grid;gap:.6rem}
+.tally h2{font-size:1.1rem;margin:0}
+.tcount{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-family:var(--f-display);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tcount span{display:inline-flex;align-items:center;gap:.35rem}
+.tcount i{width:.8rem;height:.8rem;border-radius:50%;display:inline-block;border:2px solid}
+.tcount .g i{background:var(--go);border-color:var(--go)} .tcount .y i{background:var(--wait);border-color:var(--wait)} .tcount .r i{background:var(--stop);border-color:var(--stop)} .tcount .o i{border-color:var(--muted)}
+.tbar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line)}
+.tbar i{display:block;height:100%}
+.tbar .g{background:var(--go)} .tbar .y{background:var(--wait)} .tbar .r{background:var(--stop)}
+.tally .row{display:flex;flex-wrap:wrap;gap:.4rem}
+
+/* Stigen */
+.route-h{font-size:1.25rem;margin:0 0 .25rem}
+.route-sub{margin:0 0 1rem;color:var(--muted);font-size:.95rem}
+.route{list-style:none;margin:0;padding:0;position:relative}
+.route::before{content:"";position:absolute;left:15px;top:16px;bottom:16px;border-left:2px dotted var(--water)}
+.route a{display:grid;grid-template-columns:32px minmax(0,1fr);gap:.85rem;padding:.45rem 0;text-decoration:none;color:var(--ink)}
+.route .dot{width:32px;height:32px;border-radius:50%;background:var(--surface);border:2px solid var(--water);display:grid;place-items:center;font-family:var(--f-display);font-weight:700;color:var(--water);position:relative;font-variant-numeric:tabular-nums}
+.route .q{font-family:var(--f-display);font-weight:600;font-size:1.05rem;line-height:1.3;display:block}
+.route .t{font-size:.88rem;color:var(--muted);display:block;line-height:1.4}
+
+/* Delar */
+.part{scroll-margin-top:7.5rem;padding-top:3.25rem}
+.part-head h2{font-size:clamp(1.75rem,6vw,2.3rem);margin:.35rem 0 .35rem;color:var(--ink)}
+.part-head .sub{font-family:var(--f-display);color:var(--muted);margin:0 0 .6rem;font-size:1rem}
+.facit{display:inline-block;font-family:var(--f-display);font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.1rem .6rem}
+.gk{margin:1.4rem 0 1.25rem}
+.hand{font-family:var(--f-hand);font-weight:600;color:var(--acc);font-size:1.35rem;line-height:1}
+.gk p{font-family:var(--f-display);font-weight:600;font-size:1.22rem;line-height:1.45;margin:.25rem 0 0}
+.intro{margin:1rem 0 0}
+
+.item{display:grid;grid-template-columns:2.9rem minmax(0,1fr);gap:0 .9rem;padding-block:1.4rem;border-top:1px solid var(--line);scroll-margin-top:7.5rem}
+.num{font-family:var(--f-display);text-align:right;color:var(--muted);font-size:.68rem;letter-spacing:.04em;padding-top:.1rem;line-height:1.2}
+.num b{display:block;font-size:1.35rem;color:var(--acc);letter-spacing:0;font-variant-numeric:tabular-nums;margin-bottom:.15rem}
+.body{min-width:0}
+.item h3{font-size:1.3rem;margin:0 0 .55rem}
+.item .sub{font-size:.9rem;color:var(--muted);margin:-.3rem 0 .6rem;font-style:italic}
+.lvl{margin:0 0 .75rem}
+.tag{display:inline-block;font-family:var(--f-display);font-weight:700;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.12rem .55rem;margin-bottom:.35rem;line-height:1.5}
+.tag-e{background:var(--acc);color:var(--on-acc)}
+.tag-h{border:1.5px solid var(--acc);color:var(--acc)}
+.e-svar p,.u-e p{margin:0 0 .5rem}
+.knep{background:var(--marker-soft);border-radius:10px;padding:.6rem .8rem;margin:0 0 .75rem;font-size:.97rem;line-height:1.5}
+.knep .hand{color:var(--ink);margin-right:.25rem;font-size:1.3rem}
+.term .tk .hand,.gk .hand{color:var(--acc)}
+
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+.hi>summary,.challenge details>summary{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--f-display);font-weight:600;font-size:.95rem;color:var(--acc);background:var(--acc-soft);border-radius:999px;padding:.45rem .95rem;min-height:40px}
+.hi>summary::before,.challenge details>summary::before{content:"+";font-weight:700}
+.hi[open]>summary::before,.challenge details[open]>summary::before{content:"−"}
+details .when-open{display:none}
+details[open]>summary .when-open{display:inline}
+details[open]>summary .when-closed{display:none}
+.hi[open]>summary,.challenge details[open]>summary{margin-bottom:.85rem}
+.hi-body{border-left:2px solid var(--acc-soft);padding-left:.9rem}
+ol.chain-n{list-style:none;counter-reset:s;padding:0;margin:0 0 .5rem}
+ol.chain-n>li{counter-increment:s;position:relative;padding-left:2rem;margin:0 0 .55rem;font-size:.97rem}
+ol.chain-n>li::before{content:counter(s);position:absolute;left:0;top:.15rem;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--acc);color:var(--on-acc);font-family:var(--f-display);font-weight:700;font-size:.75rem;display:grid;place-items:center}
+
+/* Trafikljus */
+.lights{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin-top:.9rem}
+.lq{font-family:var(--f-display);font-size:.85rem;color:var(--muted);margin-right:.2rem}
+.lights button{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.25rem .7rem;font-family:var(--f-display);font-size:.85rem;cursor:pointer;min-height:34px}
+.lights button i{width:.75rem;height:.75rem;border-radius:50%;border:2px solid currentColor;display:inline-block}
+.lights button[data-v="g"] i{color:var(--go)} .lights button[data-v="y"] i{color:var(--wait)} .lights button[data-v="r"] i{color:var(--stop)}
+.lights button[aria-pressed="true"]{border-color:var(--ink);font-weight:700}
+.lights button[aria-pressed="true"] i{background:currentColor}
+[data-light="g"]>.num b::after,[data-light="y"]>.num b::after,[data-light="r"]>.num b::after{content:"";display:block;width:.6rem;height:.6rem;border-radius:50%;margin:.3rem 0 0 auto}
+[data-light="g"]>.num b::after{background:var(--go)} [data-light="y"]>.num b::after{background:var(--wait)} [data-light="r"]>.num b::after{background:var(--stop)}
+body.gom #las [data-card][data-light="g"]{display:none}
+
+/* Rutor och småformat från plugghäftet */
+.box{border-radius:10px;padding:.7rem .9rem;margin:.6rem 0 .4rem;font-size:.93rem}
+.box strong{display:block;font-family:var(--f-display);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.15rem}
+.box p{margin:0}
+.note{background:var(--water-soft)} .note strong{color:var(--water)}
+.formula{display:inline-block;font-family:var(--f-display);font-weight:600;background:var(--surface);border:1.5px solid var(--acc);border-radius:8px;padding:.1rem .55rem;margin:.2rem 0;font-size:.93rem}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.45rem 0 .6rem}
+.chip{border:1.5px solid var(--acc);border-radius:8px;padding:.15rem .5rem;background:var(--surface);text-align:center;line-height:1.2;font-family:var(--f-display);font-weight:600;font-size:.88rem}
+.chip small{display:block;font-size:.7rem;color:var(--muted);font-weight:400}
+.arr{color:var(--acc);font-family:var(--f-display);font-weight:700}
+ul.tight,ol.tight{margin:.3rem 0 .4rem;padding-left:1.3rem}
+ul.tight li,ol.tight li{margin-bottom:.35rem}
+.tbl-wrap{overflow-x:auto;margin:.3rem 0 .6rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+table.mini th,table.mini td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+table.mini th{font-family:var(--f-display);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+table.mini td.sig{font-family:var(--f-display);font-weight:700;color:var(--acc);white-space:nowrap}
+table.pmtable,table.grid4{border-collapse:separate;border-spacing:.35rem;min-width:30rem;margin:-.35rem}
+table.pmtable th,table.grid4 th{font-family:var(--f-display);font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;color:var(--acc);text-align:left;vertical-align:top;padding:.2rem .3rem}
+table.pmtable td,table.grid4 td{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.5rem .65rem;vertical-align:top;line-height:1.45}
+table.pmtable td:nth-child(2){background:var(--moss-soft);border-color:transparent}
+table.pmtable td:nth-child(3){background:var(--warn-soft);border-color:transparent}
+table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);font-weight:400}
+.model{background:var(--surface);border-left:3px solid var(--acc);border-radius:0 8px 8px 0;padding:.6rem .85rem;margin:.6rem 0 0;font-size:.95rem}
+.keybox{background:var(--acc-soft);border-radius:10px;padding:.65rem .85rem;margin-top:.7rem;font-size:.95rem}
+.aside{font-size:.93rem;background:var(--stone-soft);border-radius:8px;padding:.55rem .8rem;margin:.6rem 0 0}
+.steps5{display:grid;gap:.45rem}
+.steps5>div{border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;background:var(--surface);font-size:.95rem}
+.steps5>div span{display:block;font-family:var(--f-display);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--acc)}
+
+/* Figurer */
+.fig{margin:.5rem 0 1rem;padding:.85rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.fig-small{max-width:22rem}
+.fig svg,.fig-kol svg,.fig-mid svg{display:block;width:100%;height:auto;fill:var(--ink)}
+.fig svg text,.figrow svg text{font-family:var(--f-display)}
+.figrow{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin:.4rem 0 .8rem}
+.figrow>*{min-width:0}
+.figrow.top{align-items:flex-start}
+.figrow.top>div:first-child{flex:1 1 15rem}
+.figrow>ol{flex:1 1 13rem}
+.fig-kol,.fig-mid,.fig-wide,.fig-web{flex:1 1 18rem;max-width:28rem;padding:.6rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.fig-web,.fig-wide{max-width:32rem;flex-basis:100%}
+.pyr{display:grid;grid-template-columns:minmax(0,1fr) 9.5rem;gap:.8rem;align-items:center}
+@media (max-width:480px){.pyr{grid-template-columns:1fr}}
+.pyr-stack{display:grid;gap:.2rem}
+.slab{width:var(--w);margin-inline:auto;background:var(--water-soft);border-radius:6px;text-align:center;padding:.3rem .3rem;font-family:var(--f-display);font-size:.85rem;line-height:1.25}
+.slab b{display:block} .slab span{color:var(--muted);font-variant-numeric:tabular-nums}
+.slab.prod{background:var(--moss-soft)}
+.pyr-side p{margin:0 0 .5rem;font-family:var(--f-display);font-size:.82rem;line-height:1.35;color:var(--muted)}
+.pyr-side b{display:block;font-size:.95rem}
+.up-r b{color:var(--warn)} .down-g b{color:var(--moss)}
+.tarta{display:grid;gap:.25rem;justify-items:center}
+.lag{border-radius:10px;text-align:center;padding:.45rem .6rem;font-family:var(--f-display);font-size:.82rem;line-height:1.3;color:var(--muted)}
+.lag b{display:block;color:var(--ink);font-size:.95rem}
+.lag.top{width:52%;background:var(--marker-soft);border:1.5px solid var(--marker)}
+.lag.mid{width:76%;background:var(--water-soft)}
+.lag.bot{width:100%;background:var(--moss-soft)}
+
+/* Del 3 */
+.compare{display:grid;gap:.7rem;margin:1rem 0 0}
+.cmp{border-radius:12px;padding:.8rem .95rem}
+.cmp p{margin:0}
+.cmp.e{background:var(--stone-soft)}
+.cmp.h{background:var(--plum-soft);border:1.5px solid var(--plum)}
+.cmp-l{font-family:var(--f-display);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.3rem!important}
+.cmp.h .cmp-l{color:var(--plum)}
+.n{display:inline-grid;place-items:center;min-width:1.2rem;height:1.2rem;border-radius:999px;background:var(--plum);color:var(--on-acc);font-family:var(--f-display);font-size:.7rem;font-weight:700;margin:0 .2rem 0 .1rem;vertical-align:.1rem}
+.legend{font-family:var(--f-display);font-size:.82rem;color:var(--muted);margin-top:.5rem!important}
+.h-mid{font-size:1.25rem;margin:2rem 0 .2rem}
+.domino{list-style:none;padding:0;margin:.7rem 0 0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr))}
+.domino li{border:1.5px solid var(--acc);border-radius:10px;padding:.55rem .6rem;background:var(--surface);text-align:center}
+.domino b{display:block;font-family:var(--f-display);font-size:1.05rem;color:var(--acc);line-height:1.2}
+.domino small{display:block;font-family:var(--f-display);font-size:.78rem;color:var(--muted);line-height:1.3;margin-top:.2rem}
+.two{display:grid;gap:.8rem;margin-top:1.6rem}
+@media (min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.panel{border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;background:var(--surface)}
+.panel h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--acc)}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:.3rem;font-size:.95rem}
+.checks li{padding-left:1.6rem;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:.3rem;width:.95rem;height:.95rem;border:1.5px solid var(--acc);border-radius:3px}
+.signal{display:flex;flex-wrap:wrap;gap:.3rem;margin:0 0 .6rem}
+.signal span{border:1px solid var(--acc);color:var(--acc);border-radius:999px;padding:.05rem .55rem;font-family:var(--f-display);font-size:.85rem}
+.four{display:grid;grid-template-columns:5.5rem repeat(2,minmax(0,1fr));gap:.35rem;margin-top:.7rem;font-family:var(--f-display);font-size:.85rem}
+.four .fl{font-weight:700;color:var(--acc);font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;align-self:end}
+.four .cell{border:1.5px dashed var(--acc);border-radius:8px;padding:.5rem .55rem;min-height:4rem;color:var(--muted)}
+.challenge{border:1.5px dashed var(--acc);border-radius:14px;background:var(--surface);padding:1.1rem .9rem 1.1rem .5rem;margin-block:1.25rem}
+.challenge + .challenge{margin-top:1.25rem}
+.goal{font-size:.88rem;color:var(--muted);margin:0 0 .3rem}
+.goal .hand{font-size:1.15rem;margin-right:.2rem}
+.why{font-family:var(--f-display);font-size:.88rem;color:var(--acc);border-top:1px solid var(--line);padding-top:.55rem;margin:.8rem 0 0}
+
+/* Del 4 */
+.fq-sec{font-size:1.15rem;margin:1.8rem 0 .5rem;color:var(--acc)}
+.fq-list{border-top:1px solid var(--line)}
+.fq{border-bottom:1px solid var(--line);scroll-margin-top:7.5rem}
+.fq>summary{display:grid;grid-template-columns:2.2rem minmax(0,1fr) auto;gap:.6rem;padding:.7rem 0;align-items:baseline}
+.fq>summary::after{content:"Visa";font-family:var(--f-display);font-size:.8rem;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:0 .5rem}
+.fq[open]>summary::after{content:"Dölj"}
+.fn{font-family:var(--f-display);font-weight:700;color:var(--acc);text-align:right;font-variant-numeric:tabular-nums}
+.fqq{font-family:var(--f-display);font-weight:600;font-size:1rem;line-height:1.35}
+.star{color:var(--wait)}
+.fa-wrap{padding:0 0 .9rem 2.8rem}
+.fa{margin:0;background:var(--acc-soft);border-radius:10px;padding:.6rem .8rem;font-size:.97rem}
+.fq .lights{margin-top:.55rem}
+
+/* Del 5 */
+.terms{display:grid;gap:.7rem;margin-top:1rem}
+@media (min-width:640px){.terms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.term{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:.8rem .9rem;scroll-margin-top:7.5rem}
+.term h3{font-size:1.15rem;margin:0 0 .3rem}
+.term .def{margin:0 0 .35rem;font-size:.95rem;line-height:1.5}
+.term .tk{margin:0;font-family:var(--f-display);font-size:.9rem;color:var(--muted)}
+.term .tk .hand{font-size:1.15rem}
+.term .lights{margin-top:.6rem}
+.term .lq{display:none}
+.term[data-light="g"]{border-color:var(--go)} .term[data-light="y"]{border-color:var(--wait)} .term[data-light="r"]{border-color:var(--stop)}
+
+/* Kvällen före */
+.hooks{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));margin-top:1rem}
+.hooks div{border-radius:10px;padding:.6rem .75rem;font-size:.9rem;line-height:1.4;font-family:var(--f-display);color:var(--muted)}
+.hooks b{display:block;color:var(--ink);font-size:.98rem;margin-bottom:.1rem}
+.k-e{background:var(--moss-soft)} .k-h{background:var(--water-soft)}
+.small-d b{font-size:.95rem}
+.nums{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));margin:.8rem 0 0}
+.nums div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem}
+.nums dt{font-family:var(--f-display);font-weight:700;font-size:1.3rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.nums dd{margin:.15rem 0 0;font-family:var(--f-display);font-size:.82rem;color:var(--muted);line-height:1.35}
+.foot{font-size:.85rem;color:var(--muted);margin:3rem 0 3rem;border-top:1px solid var(--line);padding-top:1rem}
+.pdflink{margin:0 0 1.5rem}
+.pdflink a{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--f-display);font-weight:600;font-size:.98rem;text-decoration:none;color:var(--on-acc);background:var(--water);border-radius:999px;padding:.6rem 1.1rem;min-height:44px}
+
+/* Förhör */
+.quiz{padding-block:1.75rem 4rem}
+.quiz h2{font-size:2rem;margin:0 0 .3rem}
+.qcontrols{display:grid;gap:.6rem;margin:1rem 0 1.1rem}
+.qparts,.qopts{display:flex;flex-wrap:wrap;gap:.35rem}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.3rem .8rem;font-family:var(--f-display);font-size:.9rem;cursor:pointer;min-height:36px;font-variant-numeric:tabular-nums}
+.pill[aria-pressed="true"]{background:var(--water);border-color:var(--water);color:var(--on-acc)}
+.qprog{display:grid;gap:.35rem;margin-bottom:.9rem;font-family:var(--f-display);font-size:.92rem}
+.card{min-height:16rem;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.25rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;cursor:pointer}
+.card .meta{font-family:var(--f-display);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+.card .front{font-family:var(--f-display);font-weight:700;font-size:1.45rem;line-height:1.25;margin:0;text-wrap:balance}
+.card .ask{font-family:var(--f-display);color:var(--water);font-size:.95rem;margin:0}
+.card .back{border-top:1px dashed var(--line);padding-top:.75rem;display:grid;gap:.6rem;font-size:.97rem}
+.card .back>*{margin:0}
+.card .back .fa,.card .back .knep{margin:0}
+.card .hint{margin-top:auto;font-family:var(--f-display);font-size:.85rem;color:var(--muted)}
+.card .goto{font-family:var(--f-display);font-size:.88rem}
+.qactions{display:flex;gap:.5rem;margin-top:.8rem}
+.qactions .btn{flex:1}
+.btn{font-family:var(--f-display);font-weight:600;font-size:1rem;padding:.7rem .6rem;border-radius:12px;border:1.5px solid var(--ink);background:transparent;cursor:pointer;min-height:48px}
+.btn.primary{background:var(--water);border-color:var(--water);color:var(--on-acc)}
+.btn.r{border-color:var(--stop);color:var(--stop)} .btn.y{border-color:var(--wait);color:var(--ink)} .btn.g{background:var(--go);border-color:var(--go);color:var(--on-acc)}
+.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;font-family:var(--f-display);font-size:.88rem;cursor:pointer;margin-top:1.5rem;padding:.4rem 0;min-height:36px}
+.card.done{text-align:center;justify-content:center;align-items:center;cursor:default}
+
+@media (max-width:480px){
+  .item{grid-template-columns:2.3rem minmax(0,1fr);gap:0 .6rem}
+  .num b{font-size:1.1rem}
+  .fa-wrap{padding-left:0}
+  .four{grid-template-columns:4.2rem repeat(2,minmax(0,1fr))}
+}
+@media print{
+  .pdflink{display:none!important}
+  .part-head{break-after:avoid}
+  .part-head+.gk{break-before:avoid}
+  .topbar,#forhor,.lights,.tally,.hi>summary,.challenge details>summary,.fq>summary::after{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .item,.term,.challenge,.fq{break-inside:avoid}
+  .part{padding-top:1.5rem}
+}
+
+/* Uppdateringsknapp: hård refresh för sidor som är sparade på hemskärmen */
+.refresh{flex-shrink:0;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:inline-grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.refresh:active{background:var(--stone-soft,var(--line))}
+.refresh.busy{opacity:.55}
+@media (prefers-reduced-motion: no-preference){.refresh.busy svg{animation:refresh-spin .8s linear infinite}}
+@keyframes refresh-spin{to{transform:rotate(360deg)}}
+/* Smala skärmar: tajtare sidhuvud så att brödsmulan, Läs/Förhör och knappen ryms utan att klippas */
+@media (max-width:430px){
+  .toprow>.crumbs-sm{flex:0 1 auto;min-width:0}
+  .toprow{gap:.4rem}
+  .crumbs-sm{gap:.2rem}
+  .crumbs-sm a{padding:.15rem .5rem;font-size:.9rem}
+  .seg button{padding:.4rem .72rem;font-size:.9rem}
+  .refresh{width:34px;height:34px}
+}
+
+/* Sidbrytningar i PDF:en: varje del på ny sida, rubriker hålls ihop med det som följer, rutor delas inte */
+@media print{
+  body{font-size:10pt}
+  .challenge{font-size:.94em;padding-block:.8rem}
+  .challenge .knep,.challenge .why{font-size:.9em}
+  .challenge .knep{margin-bottom:.5rem}
+  ol.chain-n>li{margin-bottom:.4rem}
+  .lag{padding:.25rem .5rem;font-size:.75rem}
+  .lag b{font-size:.85rem}
+  .nums,.hooks,.tarta{break-inside:avoid}
+  .h-mid+dl{break-after:avoid}
+  .route-h,.route-sub,.route{display:none!important}
+  .hero{padding-top:0;padding-bottom:0}
+  .part{break-before:page;padding-top:0}
+  .part-head,.gk,.intro,.h-mid,.h-mid+p,.h-mid+ol{break-after:avoid}
+  .compare,.cmp,.two,.panel,.domino li,.four,.tarta,.hooks div,.nums div,.box,.knep,.tbl-wrap,table tr,.hi-body li,.levels div,.term{break-inside:avoid}
+  .item{padding-block:1rem}
+  .hooks{grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem;margin-top:.5rem}
+  .hooks div{font-size:.7rem;line-height:1.28;padding:.3rem .45rem}
+  .hooks b{font-size:.78rem}
+  .lag{padding:.15rem .4rem}
+  .h-mid{margin-top:1rem}
+  .two{margin-top:.8rem}
+  .compare{margin-top:.5rem}
+  #kvallen .part-head .sub{margin-bottom:0}
+  .nums div{padding:.3rem .5rem}
+  .nums dd{font-size:.66rem;line-height:1.25}
+  #kvallen .box{padding:.4rem .7rem;font-size:.8rem;margin-top:.6rem!important}
+  .tarta{gap:.12rem}
+  .lag{font-size:.68rem;line-height:1.2}
+  .lag b{font-size:.78rem}
+  .panel{padding:.5rem .8rem}
+  .panel h3{font-size:1rem;margin-bottom:.3rem}
+  .checks{gap:.15rem;font-size:.85rem}
+  .signal span{font-size:.76rem}
+  #kvallen .intro{display:none}
+  .foot{display:none}
+  .hooks div{padding:.25rem .4rem}
+  .nums{grid-template-columns:repeat(5,minmax(0,1fr));gap:.35rem}
+  .nums dt{font-size:1.05rem}
+  .nums dd{font-size:.72rem}
+  #kvallen .h-mid{margin-top:.8rem}
+}
+
+/* Uppdateringsknapp: hård refresh för sidor som är sparade på hemskärmen */
+.refresh{flex-shrink:0;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:inline-grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.refresh:active{background:var(--stone-soft,var(--line))}
+.refresh.busy{opacity:.55}
+@media (prefers-reduced-motion: no-preference){.refresh.busy svg{animation:refresh-spin .8s linear infinite}}
+@keyframes refresh-spin{to{transform:rotate(360deg)}}
+/* Smala skärmar: tajtare sidhuvud så att brödsmulan, Läs/Förhör och knappen ryms utan att klippas */
+@media (max-width:430px){
+  .toprow>.crumbs-sm{flex:0 1 auto;min-width:0}
+  .toprow{gap:.4rem}
+  .crumbs-sm{gap:.2rem}
+  .crumbs-sm a{padding:.15rem .5rem;font-size:.9rem}
+  .seg button{padding:.4rem .72rem;font-size:.9rem}
+  .refresh{width:34px;height:34px}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <div class="toprow">
+      <nav class="brand crumbs-sm" aria-label="Du är här"><a href="../../">Sarah</a><span aria-hidden="true">›</span><a href="../">Språket</a></nav>
+      <div class="seg" role="group" aria-label="Läge">
+        <button type="button" id="tab-las" aria-pressed="true">Läs</button>
+        <button type="button" id="tab-forhor" aria-pressed="false">Förhör</button>
+      </div>
+      <button type="button" class="refresh" id="refresh" aria-label="Ladda om sidan med senaste versionen" title="Ladda om med senaste versionen"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></button>
+    </div>
+    <nav class="partnav" id="partnav" aria-label="Delar">
+      <a href="#del1"><b>1</b>Du och andra</a>
+      <a href="#del2"><b>2</b>Dialekter</a>
+      <a href="#del3"><b>3</b>Grupper</a>
+      <a href="#del4"><b>4</b>Situation och nutid</a>
+      <a href="#begrepp"><b>5</b>Begrepp</a>
+      <a href="#kvallen"><b>★</b>Kvällen före</a>
+    </nav>
+  </div>
+</header>
+
+<main id="las">
+<div class="inner">
+<section class="hero" id="start">
+  <p class="eyebrow">Svenska · Olika sidor av språket</p>
+  <h1>Olika sidor <span>av språket</span></h1>
+  <p class="lead">Allt du ska kunna inför provet om hur språket varierar. Varje instuderingsfråga får ett kort svar för E, ett svar i flera steg för högre betyg och ett minnesknep.</p>
+  <p class="pdflink" id="pdflink"><a href="olika-sidor-av-spraket.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↓</span> Öppna plugghäftet som PDF (för att skriva ut)</a></p>
+  <ul class="howto">
+    <li>Läs E-svaret och säg det högt med egna ord. Skriv det sedan i ditt eget dokument med egna formuleringar.</li>
+    <li>Fäll ut ”Högre nivå” när E sitter. Där förklaras sambanden i flera steg.</li>
+    <li>Tänd en lampa på varje fråga: grön = kan, gul = osäker, röd = kan inte än. Plugga rött först.</li>
+    <li>Testa dig i Förhör. Lamporna följer med, och kort som lyser grönt försvinner ur högen.</li>
+    <li>Kvällen före provet: läs sista delen. Alla knep får plats på en sida.</li>
+  </ul>
+  <div class="levels">
+    <div><span class="tag tag-e" style="--acc:var(--moss)">E-nivå · grunden</span><br>Det du <b>måste</b> kunna. Kort och exakt, med de viktigaste orden markerade.</div>
+    <div><span class="tag tag-h" style="--acc:var(--plum)">Högre nivå · samband</span><br>Samma sak i <b>flera steg</b>: orsak, följd, motargument och slutsats.</div>
+    <div><span class="hand" style="--acc:var(--ink)">Minnesknep</span><br>En bild eller ramsa som får det att fastna. Ju fånigare, desto bättre.</div>
+  </div>
+  <div class="tally" aria-live="polite">
+    <h2>Dina lampor</h2>
+    <div class="tcount" id="tcount"></div>
+    <div class="tbar" id="tbar"></div>
+    <div class="row">
+      <button type="button" class="pill" id="gom" aria-pressed="false">Göm det som lyser grönt</button>
+      <button type="button" class="pill" id="allhi" aria-pressed="false">Fäll ut alla svar på högre nivå</button>
+    </div>
+    <p class="muted small" style="margin:0">Lamporna sparas bara i den här webbläsaren.</p>
+  </div>
+
+  <h2 class="route-h">Vägen genom provet</h2>
+  <p class="route-sub">Fyra delar, en ordlista och en sista kväll. Ta dem i ordning.</p>
+  <ol class="route">
+    <li><a href="#del1"><span class="dot">1</span><span><span class="q">Hur pratar jag, och varför ändrar jag mig?</span><span class="t">Idiolekt och att anpassa språket</span></span></a></li>
+    <li><a href="#del2"><span class="dot">2</span><span><span class="q">Hur pratar man olika på olika platser?</span><span class="t">Dialekter, dialektutjämning, standardspråk och dialekternas framtid</span></span></a></li>
+    <li><a href="#del3"><span class="dot">3</span><span><span class="q">Hur skiljer sig språket mellan människor?</span><span class="t">Sociolekt, kronolekt, slang och kön</span></span></a></li>
+    <li><a href="#del4"><span class="dot">4</span><span><span class="q">När använder vi vilket språk?</span><span class="t">Prestige, formellt och informellt, digitalt språk och språkets utveckling</span></span></a></li>
+    <li><a href="#begrepp"><span class="dot">5</span><span><span class="q">Kan jag orden?</span><span class="t">20 begrepp med minnesknep</span></span></a></li>
+    <li><a href="#kvallen"><span class="dot">★</span><span><span class="q">Kvällen före provet</span><span class="t">Allt på en sida</span></span></a></li>
+  </ol>
+</section>
+
+<section class="part" id="del1">
+  <div class="part-head"><p class="eyebrow">Del 1</p><h2>Du och andra</h2><p class="sub">Hur pratar jag, och varför ändrar jag mig?</p><span class="facit">Instuderingsfråga 1–2</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Ingen pratar som någon annan, och du pratar olika med olika människor.</mark></p></div>
+
+<article class="item" id="F1" data-card data-group="du" data-front="Vad menas med idiolekt, och vad påverkar en persons idiolekt?" data-code="F1">
+  <div class="num"><b>F1</b>fråga&nbsp;1</div>
+  <div class="body">
+    <h3>Vad menas med idiolekt, och vad påverkar en persons idiolekt?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Idiolekt</b> är <mark>en enskild människas eget, unika sätt att tala</mark> (och skriva): hens ord, uttal, uttryck och favoritfraser. Ingen pratar exakt likadant som någon annan.
+ <br>Det som påverkar idiolekten är bland annat <b>geografiska faktorer</b> (var du bor och vuxit upp, alltså din dialekt) och <b>sociala faktorer</b> (vem du umgås med: familj, vänner, skola, jobb). Även <b>ålder, utbildning och intressen</b> spelar in.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Idiolekt = språkets fingeravtryck.</b> <i>Idios</i> betyder ”egen” på grekiska. Din idiolekt är ditt eget fingeravtryck: den liknar andras, men ingen har exakt samma.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Din idiolekt är <b>summan av alla påverkningar</b> på dig: din dialekt, din sociolekt, din kronolekt och dina personliga vanor (t.ex. att säga ”liksom” eller ”typ” ofta).</li><li>Den är <b>inte fast</b>. Den förändras genom livet när du flyttar, byter vänkrets eller börjar jobba.</li><li>Alla andra ”-lekter” (dialekt, sociolekt, kronolekt) är i grunden <b>gemensamma drag hos många människors idiolekter</b>. Därför är idiolekten språkets minsta enhet.</li></ol></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F2" data-card data-group="du" data-front="Hur anpassar man sitt sätt att prata efter vem man pratar med? Ge egna exempel." data-code="F2">
+  <div class="num"><b>F2</b>fråga&nbsp;2</div>
+  <div class="body">
+    <h3>Hur anpassar man sitt sätt att prata efter vem man pratar med? Ge egna exempel.</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Vi anpassar <mark>ordval, tonläge, slang och hur formellt vi låter</mark> efter <b>situationen</b> och <b>mottagaren</b>. Exempel:
+<ul class="tight">
+<li><b>Kompisar:</b> högljudd, mycket slang, kanske svordomar.</li>
+<li><b>Hemma:</b> lugnare och mer avslappnad, färre svordomar.</li>
+<li><b>Någon äldre</b> (t.ex. mormor): du undviker slang och nya ord som hen inte förstår. Det handlar om olika <b>generationer</b>.</li>
+<li><b>Lärare eller chef:</b> du talar tydligare och artigare än med kompisar.</li>
+</ul></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Språkets klädkod.</b> Du byter språk som du byter kläder: mjukisbyxor hemma, skjorta på intervjun. Båda är du.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Vi anpassar oss för att <b>bli förstådda</b>, visa <b>respekt</b> och <b>höra till</b> gruppen.</li><li>Att växla mellan stilar (eller mellan språk) kallas <b>kodväxling</b>. Det är ingen falskhet utan en <b>språklig förmåga</b>: du vet vad som passar var.</li><li>Det hänger ihop med <b>formellt och informellt språk</b> (F11) och med <b>öppen och dold prestige</b> (F10).</li></ol><div class="box note"><strong>Skriv dina egna tre exempel</strong><p>Använd mallen: <b>Situation</b> (var?) → <b>mottagare</b> (vem?) → <b>hur språket ändras</b> (ord, ton, slang) → <b>varför</b>. Ett exempel från skolan, ett från hemma och ett från sociala medier ger bredd.</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+</section>
+<section class="part" id="del2">
+  <div class="part-head"><p class="eyebrow">Del 2</p><h2>Dialekter</h2><p class="sub">Hur pratar man olika på olika platser?</p><span class="facit">Instuderingsfråga 3–5</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Dialekter hör ihop med plats. Utjämningen drar mot standardspråk, men variationen lever vidare.</mark></p></div>
+
+<article class="item" id="F3" data-card data-group="dialekt" data-front="Dialekter: lokal dialekt, dialektutjämning, regional dialekt, regionalt standardspråk och neutralt standardspråk" data-code="F3">
+  <div class="num"><b>F3</b>fråga&nbsp;3</div>
+  <div class="body">
+    <h3>Dialekter: lokal dialekt, dialektutjämning, regional dialekt, regionalt standardspråk och neutralt standardspråk</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p><b>Dialekt</b> är språkvariation som hör ihop med <mark>en plats</mark>. Dialekter skiljer sig åt i <b>uttal</b> (inklusive satsmelodi), <b>ordförråd</b> och <b>böjningsformer</b>. Begreppen hänger ihop som en trappa, från litet och gammalt till stort och neutralt:</p>
+<div class="tbl-wrap"><table class="mini">
+<tr><td class="sig">1<br><small>minst</small></td><td><b>Lokal dialekt</b>: talas i ett <mark>litet område</mark>, t.ex. en by eller socken. Har många särdrag i ord, böjningar och uttal. Talas idag mest av äldre människor.</td></tr>
+<tr><td class="sig">2</td><td><b>Regional dialekt</b>: talas i en <mark>större landsdel</mark>, t.ex. skånska eller norrländska. Tydliga dialektdrag finns kvar.</td></tr>
+<tr><td class="sig">3</td><td><b>Regionalt standardspråk</b>: <mark>standardspråk med regional accent</mark>. De flesta svenskar talar så idag. Man förstår alla, men hör var någon kommer ifrån, mest på uttal och satsmelodi.</td></tr>
+<tr><td class="sig">4<br><small>störst</small></td><td><b>Neutralt standardspråk</b>: svenska <mark>utan regionala drag</mark>, som i nyheterna. Ligger nära skriftspråket.</td></tr>
+</table></div>
+<p><b>Dialektutjämning</b> är att <mark>skillnaderna mellan dialekterna blir mindre</mark>. Det är därför människor tar steg nedåt i trappan: från lokal dialekt mot standardspråk.</p></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Dialekttrappan.</b> By → landsdel → landsdel med accent → ingen accent. <b>Dialektutjämning är rulltrappan</b> som tar alla nedåt.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Varför sker dialektutjämning?</b> Flyttning och <b>urbanisering</b> blandar människor, <b>skolan</b> och utbildning lär ut standardspråk, och <b>radio, tv och internet</b> gör att alla hör samma språk.</li><li>Förr talade de flesta en <b>lokal dialekt</b>. Idag talar de flesta <b>regionalt standardspråk</b>, och lokala dialekter är sällsynta.</li><li>Dialektdragen finns ändå kvar, mest i <b>uttal och satsmelodi</b>, och det är det som gör att vi kan höra var någon kommer ifrån.</li></ol><div class="box note"><strong>Tre saker att vara noga med</strong><p><b>1.</b> Ordet är <b>dialektutjämning</b> (inte ”dialektjustering”). <b>2.</b> Blanda inte ihop regional dialekt och regionalt standardspråk: den regionala dialekten har kvar tydliga dialektord och böjningsformer, regionalt standardspråk har främst kvar accent. <b>3.</b> Neutralt standardspråk är <i>talat</i> språk utan regionala drag som ligger nära skriftspråket. <b>Kolla bokens egna formuleringar</b> och använd dem om de skiljer sig lite från mina.</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F4" data-card data-group="dialekt" data-front="Är det viktigt att bevara dialekterna? Motivera." data-code="F4">
+  <div class="num"><b>F4</b>fråga&nbsp;4</div>
+  <div class="body">
+    <h3>Är det viktigt att bevara dialekterna? Motivera.</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Det här är en <b>åsiktsfråga</b>: välj ståndpunkt, ge minst <b>två skäl</b> och nämn ett <b>motargument</b>. Exempelsvar:</p>
+<div class="model">Ja, jag tycker att det är värt att bevara dialekterna. De är en del av vår <mark>kultur och historia</mark>: gamla ord och uttryck berättar hur människor levde förr, och försvinner orden försvinner också kunskap. Dialekten är dessutom en del av många människors <mark>identitet</mark>. Å andra sidan behöver vi ett gemensamt språk för att förstå varandra, och språk förändras hela tiden. Därför bör vi bevara dialekter genom att <b>dokumentera och använda dem</b>, inte genom att tvinga någon att prata på ett visst sätt.</div></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Bevara = dokumentera + använda.</b> Ett språk bevaras i munnen på människor, inte i en glasmonter.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>För att bevara:</b> kulturarv, identitet och tillhörighet, språklig <b>variation och rikedom</b> (dialekter har ord för natur och yrken som standardspråket saknar), och forskning.</li><li><b>Nyans:</b> språk lever och förändras, och ingen kan tvinga människor att tala på ett visst sätt. Ett <b>gemensamt standardspråk</b> underlättar också kontakt över hela landet.</li><li><b>Hur kan man bevara?</b> Spela in och <b>dokumentera</b> dialekter i arkiv (t.ex. hos Institutet för språk och folkminnen), skriva ned lokala ord, använda dem i lokala medier och undervisning, och <b>visa stolthet</b> över sin dialekt.</li><li><b>Slutsats:</b> att bevara betyder att <b>skydda kunskapen</b> och ge människor rätt att tala sin dialekt, inte att förhindra utveckling.</li></ol><div class="box note"><strong>Du får tycka vad du vill</strong><p>Det finns inget rätt svar. Läraren bedömer <b>hur väl du motiverar</b>: ståndpunkt, skäl, exempel, motargument och slutsats. Skriv gärna ”Jag tycker inte att det är viktigt” om du tycker så, men motivera med mer än ”för mig spelar det ingen roll”, t.ex. att språk alltid förändrats.</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F5" data-card data-group="dialekt" data-front="Vad tror du om dialekternas framtid?" data-code="F5">
+  <div class="num"><b>F5</b>fråga&nbsp;5</div>
+  <div class="body">
+    <h3>Vad tror du om dialekternas framtid?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Börja med vad som <b>pågår</b> och dra sedan en <b>slutsats</b>. Exempelsvar:</p>
+<div class="model">Jag tror att de <mark>lokala dialekterna fortsätter att försvinna</mark>, eftersom vi flyttar mer och möter samma språk i skolan, tv och på nätet (dialektutjämning). Samtidigt tror jag att <mark>regionala drag lever kvar</mark> i uttal och satsmelodi, och att det uppstår <mark>nya sätt att prata</mark> bland unga, till exempel i storstäder och på sociala medier. De nya varianterna hör ihop med grupp och ålder snarare än plats.</div></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Gammalt går ned, nytt kommer upp.</b> Den lokala dialekten blir sällsynt, men språket slutar aldrig att variera.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Utjämningen fortsätter:</b> urbanisering, skola och media driver mot ett gemensamt standardspråk.</li><li><b>Motkrafter:</b> stolthet över hemorten, och sociala medier ger dialekter <b>synlighet</b> (många visar upp sin dialekt).</li><li><b>Nya varianter:</b> storstadsområden med många språk skapar nya <b>ungdomsspråk</b> och <b>etnolekter</b>. Sociala medier sprider slang snabbt.</li><li><b>Slutsats:</b> variationen försvinner inte, den <b>flyttar</b> från plats (dialekt) till grupp och ålder (sociolekt, kronolekt).</li></ol><div class="box note"><strong>Använd rätt ord</strong><p>Nya sätt att prata bland unga är oftast inte nya <b>dialekter</b> (som hör ihop med <i>plats</i>), utan <b>sociolekter</b>, <b>kronolekter</b> och <b>etnolekter</b>. Använder du de orden visar du att du kan begreppen.</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+</section>
+<section class="part" id="del3">
+  <div class="part-head"><p class="eyebrow">Del 3</p><h2>Grupper: social grupp, ålder och kön</h2><p class="sub">Hur skiljer sig språket mellan olika människor?</p><span class="facit">Instuderingsfråga 6–9</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Dialekt = plats, sociolekt = grupp, kronolekt = ålder. Slang färgar dem alla.</mark></p></div>
+
+<article class="item" id="F6" data-card data-group="grupp" data-front="Vad menas med sociolekt?" data-code="F6">
+  <div class="num"><b>F6</b>fråga&nbsp;6</div>
+  <div class="body">
+    <h3>Vad menas med sociolekt?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Sociolekt</b> är <mark>språkvariation som hör ihop med social grupp</mark>, inte med plats. Språket påverkas av <b>social bakgrund, utbildning, yrke och intressen</b>. Det syns i ordval, uttal och i hur mycket <b>slang och svordomar</b> man använder.
+<br><b>Exempel:</b> läkares och juristers <b>fackspråk</b>, snickares jargong, gamers eget språk, hiphop-språk.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Socio = sällskap.</b> Sociolekt är sällskapets språk: det du pratar med ”ditt gäng”, oavsett var du bor.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Sociolekter följer <b>grupptillhörighet</b>: yrke, utbildning, intressen, subkultur.</li><li>En person har flera ”lekter” samtidigt: en <b>dialekt</b> (plats), en <b>sociolekt</b> (grupp) och en <b>kronolekt</b> (ålder). Tillsammans med personliga vanor bildar de din <b>idiolekt</b>.</li><li><b>Etnolekt</b> är en särskild sorts sociolekt: språk som hör ihop med gemensam <b>etnisk bakgrund</b>, t.ex. det multietniska ungdomsspråk som växt fram i flerspråkiga storstadsområden.</li><li>Gruppens språk fungerar som en <b>markör</b>: det visar vilka som hör till och vilka som står utanför.</li></ol></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F7" data-card data-group="grupp" data-front="Vad menas med kronolekt?" data-code="F7">
+  <div class="num"><b>F7</b>fråga&nbsp;7</div>
+  <div class="body">
+    <h3>Vad menas med kronolekt?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Kronolekt</b> är <mark>språket inom en viss åldersgrupp</mark>, t.ex. hur ungdomar talar jämfört med äldre. Mellan generationerna skiljer sig <b>ordval, slang och uttryck</b>.
+<br><b>Exempel:</b> unga kan säga ”sus” och ”cringe” där äldre säger ”misstänkt” och ”pinsamt”.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Kronos = tid.</b> Kronolekt = tidens (ålderns) språk. Tänk <i>klockan</i>: vilken tid du är född i.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Ungdomar skapar ofta <b>nya ord och uttryck</b>, äldre håller kvar äldre ord.</li><li>Skillnader beror dels på <b>ålder</b> (ungdomsslang växer man ur), dels på <b>generation</b> (man tar med sig sitt språk genom livet).</li><li>Ibland sprids orden från unga till <b>alla åldrar</b>, och då förändras språket som helhet. Det är en av språkförändringens vägar.</li><li><b>Slang</b> (F8) är ofta en del av kronolekten, men begreppen är inte samma sak: kronolekt är hela <i>sättet att tala</i> i en åldersgrupp, slang är en sorts <i>ord</i>.</li></ol></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F8" data-card data-group="grupp" data-front="Berätta om slangord." data-code="F8">
+  <div class="num"><b>F8</b>fråga&nbsp;8</div>
+  <div class="body">
+    <h3>Berätta om slangord.</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Slangord</b> är <mark>informella ord</mark> som inte hör hemma i vårdat språk, och som ofta används i en viss grupp (ofta unga). De dyker upp hela tiden. Många <b>försvinner snabbt</b>, men vissa <b>lever länge</b> och blir vanliga ord.
+<br>Slangord uppstår på tre sätt:
+<ul class="tight">
+<li><b>Lånord</b> från andra språk, t.ex. engelska (”cringe”) och arabiska (”wallah”).</li>
+<li><b>Nya betydelser</b> för vanliga ord, t.ex. ”sjukt” eller ”fett” som förstärkning.</li>
+<li><b>Nybildningar</b> och förkortningar, t.ex. ”asg” och ”iaf”.</li>
+</ul></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Slang = språkets färskvara.</b> Har bäst före-datum, och de flesta går ut fort.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Varför använder man slang?</b> För att <b>visa tillhörighet</b>, skilja sig från andra generationer, vara rolig och kreativ.</li><li>Slang är en del av <b>kronolekt</b> (ålder) och <b>sociolekt</b> (grupp). Ordet används för att markera ”vi”.</li><li>Slang är <b>inte fel</b>, den är bara <b>informell</b>: den passar i vänskapssamtal men sällan i en jobbansökan (F11).</li><li>Slang är <b>inte samma sak som svordomar</b>, även om de ofta nämns tillsammans. Svordomar är starka ord, slang är informella ord.</li></ol></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F9" data-card data-group="grupp" data-front="Språk och kön: finns det skillnader i hur män och kvinnor pratar?" data-code="F9">
+  <div class="num"><b>F9</b>fråga&nbsp;9</div>
+  <div class="body">
+    <h3>Språk och kön: finns det skillnader i hur män och kvinnor pratar?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Forskning har hittat <b>vissa tendenser</b>:
+<div class="tbl-wrap"><table class="mini">
+<tr><td class="sig">Kvinnor</td><td>oftare <mark>stödjer samtalet</mark> (”mm”, ”ja just det”), <b>lyssnar</b>, ställer <b>följdfrågor</b> och använder fler småord.</td></tr>
+<tr><td class="sig">Män</td><td>oftare <mark>avbryter</mark>, tar mer <b>talutrymme</b>, diskuterar och <b>tävlar</b> i samtal, använder fler <b>svordomar</b> och en hårdare, mer direkt ton. Det kopplas till föreställningar om <b>manlighet</b>.</td></tr>
+</table></div>
+<b>Men:</b> skillnaderna är <mark>tendenser, inte regler</mark>, och <b>andra faktorer är viktigare än kön</b>: t.ex. dialekt, ålder, social bakgrund och situation.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>”Brukar”, inte ”är”.</b> Skriv aldrig ”kvinnor pratar så och män pratar så”. Skriv ”kvinnor <i>brukar</i> oftare …”.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Skillnaderna inom gruppen är större än mellan grupperna.</b> Två killar kan prata mycket olika, och många kvinnor avbryter och svär.</li><li><b>Förklaring:</b> skillnaderna beror mer på <b>socialisering</b> och <b>förväntningar</b> (hur man tror att kvinnor och män ska låta) än på att man föds med olika språk.</li><li>Situationen spelar roll: i samtal med vänner pratar man annorlunda än i skolan, och samma person ändrar sig beroende på vem hen pratar med (F2).</li><li>Språket förändras också: skillnaderna minskar över tid, och nya ord som <b>hen</b> visar att vi diskuterar vad kön betyder för språket.</li></ol><div class="box note"><strong>Vanligt missförstånd</strong><p>Det är en myt att kvinnor <i>pratar mer</i> än män. I många studier tar män tvärtom mer talutrymme i blandade grupper. Skriv hellre att det handlar om <b>hur</b> man pratar (stödjande eller tävlande samtalsstil) än hur <b>mycket</b>.</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+</section>
+<section class="part" id="del4">
+  <div class="part-head"><p class="eyebrow">Del 4</p><h2>Språket i olika situationer och i nutid</h2><p class="sub">När, var och hur använder vi olika språk?</p><span class="facit">Instuderingsfråga 10–13</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Du väljer stil efter situation. Digitala medier ger dig fler stilar, inte sämre språk.</mark></p></div>
+
+<article class="item" id="F10" data-card data-group="sit" data-front="Vad är skillnaden mellan öppen och dold prestige?" data-code="F10">
+  <div class="num"><b>F10</b>fråga&nbsp;10</div>
+  <div class="body">
+    <h3>Vad är skillnaden mellan öppen och dold prestige?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><div class="tbl-wrap"><table class="mini">
+<tr><td class="sig">Öppen<br>prestige</td><td>När man värderar ett språkbruk <mark>öppet och officiellt</mark> som ”fint” och ”rätt”: <b>standardspråk</b> och vårdat språk. Man lyfter fram det i skolan och i formella sammanhang, och det är det man ”borde” säga.</td></tr>
+<tr><td class="sig">Dold<br>prestige</td><td>När ett språkbruk som <mark>inte räknas som fint</mark> ändå ger <b>status inom gruppen</b>: <b>slang, dialekt, svordomar</b>. Det ger tillhörighet och trovärdighet (”cool”), men man pratar sällan om det öppet.</td></tr>
+</table></div>
+<b>Exempel:</b> en elev pratar vårdat med läraren (öppen prestige) men använder slang med kompisarna, där det ger status att prata så (dold prestige).</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Öppen = scen, dold = bakom scenen.</b> På scenen vill alla låta ”rätt”. Bakom scenen är det gängets språk som ger poäng.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Samma person</b> använder ofta båda. Man växlar efter situation (F2, F11).</li><li>Dold prestige förklarar <b>varför människor behåller dialekt eller slang</b> fast de vet att standardspråket har högre officiell status.</li><li>Det finns också en <b>risk</b>: vissa dialekter och sociolekter kan få <b>lägre status</b> (fördomar), t.ex. i jobbintervjuer.</li><li>Båda krafterna påverkar språkutvecklingen: <b>öppen prestige drar mot standardspråk</b> (dialektutjämning), <b>dold prestige bromsar</b> och skapar nya varianter.</li></ol></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F11" data-card data-group="sit" data-front="Hur skiljer sig formellt och informellt språkbruk åt? Ge egna exempel." data-code="F11">
+  <div class="num"><b>F11</b>fråga&nbsp;11</div>
+  <div class="body">
+    <h3>Hur skiljer sig formellt och informellt språkbruk åt? Ge egna exempel.</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><div class="tbl-wrap"><table class="mini">
+<tr><td class="sig">Formellt</td><td>I <mark>officiella situationer</mark> och i skrift till okända eller överordnade: uppsats, jobbansökan, möte med myndighet, tal. <b>Hela meningar</b>, korrekt grammatik, vårdade ord, ingen eller lite slang.</td></tr>
+<tr><td class="sig">Informellt</td><td>Med <mark>vänner och familj</mark>, i sms och chatt. <b>Talspråkliga former</b>, slang, förkortningar, ofullständiga meningar, ibland svordomar.</td></tr>
+</table></div>
+<b>Samma budskap, tre stilar:</b>
+<ul class="tight">
+<li><i>Formellt:</i> ”Jag skulle vilja boka en tid hos er.”</li>
+<li><i>Neutralt:</i> ”Kan jag få en tid?”</li>
+<li><i>Informellt:</i> ”Fixar du en tid åt mig?”</li>
+</ul></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Skjorta eller mjukisbyxor.</b> Båda är fina kläder, men inte på samma ställe.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Stilen styrs av <b>mottagaren</b> (vän eller okänd?), <b>syftet</b> (be om hjälp eller skoja?) och <b>mediet</b> (tal eller skrift).</li><li>Det finns en skala med flera <b>stilnivåer</b>: högtidligt, vårdat, vardagligt, slang.</li><li>Informellt språk är <b>inte sämre</b>, bara fel på fel plats. En jobbansökan med slang kan verka ointresserad, och ett för formellt språk mot en kompis kan verka kallt.</li><li>Att kunna <b>växla</b> mellan stilarna är en viktig del av språkförmågan.</li></ol><div class="box note"><strong>Skriv dina egna exempel</strong><p>Hitta ett par där du säger <b>samma sak</b> på två sätt, i en situation du själv känner igen (t.ex. ett meddelande till läraren och ett till en kompis), och förklara <b>varför</b> stilen skiljer sig.</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F12" data-card data-group="sit" data-front="Hur har digital kommunikation (sociala medier, chattar) påverkat vårt språkbruk?" data-code="F12">
+  <div class="num"><b>F12</b>fråga&nbsp;12</div>
+  <div class="body">
+    <h3>Hur har digital kommunikation (sociala medier, chattar) påverkat vårt språkbruk?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Det digitala har påverkat språket på flera sätt:
+<ul class="tight">
+<li>Vi <b>skriver mycket mer</b>, och skriver <mark>som vi talar</mark>. Gränsen mellan tal- och skriftspråk suddas ut.</li>
+<li><b>Förkortningar</b> och nya stavningar (”asg”, ”iaf”, ”btw”).</li>
+<li><b>Emojis, gifs och memes</b> ersätter ansiktsuttryck och tonfall.</li>
+<li>Fler <b>engelska lånord</b>, och <b>slang som sprids snabbt</b> över hela världen.</li>
+<li>Olika <b>stil på olika plattformar</b> (Snapchat, skolportal, mejl).</li>
+</ul></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Chatten är talspråk i skrift.</b> Ton och mimik som saknas fylls i med emojis.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Fördelar:</b> mer skrivande, kreativitet, nya uttryckssätt, snabbare kontakt över gränser, och det är lätt att få med humor och känsla.</li><li><b>Nackdelar:</b> <b>missförstånd</b> när tonfall saknas, att formellt och informellt blandas ihop, och en oro för att engelskan tränger undan svenska ord.</li><li><b>Perspektiv:</b> oron att språket ”blir sämre” har funnits i varje generation. Många språkforskare menar att de flesta unga <b>växlar</b> mellan chattspråk och skolspråk, alltså att de bemästrar flera stilar.</li><li><b>Slutsats:</b> digital kommunikation <b>påskyndar språkförändringen</b> och ger oss <b>fler stilar</b>, men kräver att vi väljer rätt stil för mottagaren.</li></ol></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+<article class="item" id="F13" data-card data-group="sit" data-front="Utvecklas språket till det sämre eller bättre av nya ord, slang och digital kommunikation? Motivera." data-code="F13">
+  <div class="num"><b>F13</b>fråga&nbsp;13</div>
+  <div class="body">
+    <h3>Utvecklas språket till det sämre eller bättre av nya ord, slang och digital kommunikation? Motivera.</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Åsiktsfråga: <b>ta ställning</b>, ge minst <b>två argument</b>, ett <b>motargument</b> och en <b>slutsats</b>. Exempelsvar:</p>
+<div class="model">Jag tycker inte att språket blir sämre, utan att det <mark>förändras</mark>, vilket språk alltid har gjort. Nya ord och slang ger oss <mark>fler sätt att uttrycka oss</mark>, och unga kan växla mellan chattspråk och skolspråk. Det är också ett sätt att visa tillhörighet. Visst finns risker: man kan missförstå varandra när tonfallet saknas, och man kan glömma att anpassa språket till situationen. Men det är en fråga om att kunna <b>välja rätt stil</b>, inte om att språket blir sämre. Därför ser jag utvecklingen som <mark>bättre, så länge vi också behåller förmågan att skriva vårdat</mark>.</div></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Förändras ≠ försämras.</b> Förr oroade man sig över radion, tv och till och med boktryckarkonsten. Språket överlevde.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Skillnad på sätt att tänka:</b> språkvård tänker ofta <b>föreskrivande</b> (”så här bör man säga”), medan språkforskare ofta tänker <b>beskrivande</b> (”så här säger folk”).</li><li><b>Argument för ”bättre”:</b> fler uttryckssätt, snabb anpassning, kreativitet, gemenskap, och att språk som inte förändras dör.</li><li><b>Argument för ”sämre”:</b> risk för missförstånd, att ordförrådet blir ensidigt eller att engelska tränger undan svenska ord, och oro för att vårdad skrift får sämre status.</li><li>För att kunna avgöra <b>bättre eller sämre</b> måste du säga <b>efter vilket mått</b>: tydlighet, uttrycksfullhet eller gemenskap?</li><li><b>Slutsats:</b> argumentera för en egen avvägning, t.ex. ”utvecklingen är bra så länge vi lär oss växla mellan stilar”.</li></ol><div class="box note"><strong>Skrivmall för åsiktsfrågor (F4, F5, F13)</strong><p><b>1. Ståndpunkt</b> (”Jag tycker att …”) → <b>2. Argument 1</b> + exempel → <b>3. Argument 2</b> + exempel → <b>4. Motargument</b> (”Å andra sidan …”) → <b>5. Slutsats</b> (”Därför …”).</p></div></div></details>
+    <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  </div>
+</article>
+</section>
+<section class="part" id="begrepp">
+  <div class="part-head"><p class="eyebrow">Ordlista</p><h2>Begrepp</h2><p class="sub">Kan du förklara orden med egna ord?</p><span class="facit">20 begrepp från frågorna</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Sorterar du orden efter vad de handlar om (plats, grupp, ålder, situation) blir de lätta.</mark></p></div>
+<div class="terms"><div class="term" id="b-idiolekt" data-card data-group="begrepp" data-front="Idiolekt" data-code="Begrepp">
+  <h3>Idiolekt</h3><p class="def" data-back>En enskild människas unika sätt att tala.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets fingeravtryck</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-dialekt" data-card data-group="begrepp" data-front="Dialekt" data-code="Begrepp">
+  <h3>Dialekt</h3><p class="def" data-back>Språkvariation som hör ihop med en plats: skillnader i uttal, ordförråd och böjningar.</p><p class="tk" data-back><span class="hand">Knep</span> Dia = plats</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-lokal" data-card data-group="begrepp" data-front="Lokal dialekt" data-code="Begrepp">
+  <h3>Lokal dialekt</h3><p class="def" data-back>Dialekt i ett litet område, t.ex. en by. Idag mest äldre talare.</p><p class="tk" data-back><span class="hand">Knep</span> Trappans nedersta steg</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-regional" data-card data-group="begrepp" data-front="Regional dialekt" data-code="Begrepp">
+  <h3>Regional dialekt</h3><p class="def" data-back>Dialekt i en större landsdel, t.ex. skånska. Tydliga dialektdrag finns kvar.</p><p class="tk" data-back><span class="hand">Knep</span> Landsdelens språk</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-utjamning" data-card data-group="begrepp" data-front="Dialektutjämning" data-code="Begrepp">
+  <h3>Dialektutjämning</h3><p class="def" data-back>Att skillnaderna mellan dialekterna blir mindre, t.ex. genom flyttning, skola och media.</p><p class="tk" data-back><span class="hand">Knep</span> Rulltrappan nedåt</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-standard" data-card data-group="begrepp" data-front="Standardspråk" data-code="Begrepp">
+  <h3>Standardspråk</h3><p class="def" data-back>Den språkform som anses ”rätt” och används i skolan, nyheterna och officiella sammanhang.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets uniform</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-regstandard" data-card data-group="begrepp" data-front="Regionalt standardspråk" data-code="Begrepp">
+  <h3>Regionalt standardspråk</h3><p class="def" data-back>Standardspråk med regional accent (uttal, satsmelodi). Det de flesta svenskar talar idag.</p><p class="tk" data-back><span class="hand">Knep</span> Uniform med lokal brosch</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-neutral" data-card data-group="begrepp" data-front="Neutralt standardspråk" data-code="Begrepp">
+  <h3>Neutralt standardspråk</h3><p class="def" data-back>Svenska utan regionala drag. Ligger nära skriftspråket.</p><p class="tk" data-back><span class="hand">Knep</span> Nyhetsuppläsarens språk</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-sociolekt" data-card data-group="begrepp" data-front="Sociolekt" data-code="Begrepp">
+  <h3>Sociolekt</h3><p class="def" data-back>Språk som hör ihop med social grupp: bakgrund, utbildning, yrke, intressen.</p><p class="tk" data-back><span class="hand">Knep</span> Socio = sällskap</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-kronolekt" data-card data-group="begrepp" data-front="Kronolekt" data-code="Begrepp">
+  <h3>Kronolekt</h3><p class="def" data-back>Språk som hör ihop med åldersgrupp (ungdomar, äldre).</p><p class="tk" data-back><span class="hand">Knep</span> Kronos = tid</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-etnolekt" data-card data-group="begrepp" data-front="Etnolekt" data-code="Begrepp">
+  <h3>Etnolekt</h3><p class="def" data-back>Språk som hör ihop med gemensam etnisk bakgrund, t.ex. multietniskt ungdomsspråk.</p><p class="tk" data-back><span class="hand">Knep</span> Etno = folkgrupp</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-slang" data-card data-group="begrepp" data-front="Slang" data-code="Begrepp">
+  <h3>Slang</h3><p class="def" data-back>Informella ord som inte hör hemma i vårdat språk, ofta i en viss grupp. Många försvinner snabbt.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets färskvara</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-lanord" data-card data-group="begrepp" data-front="Lånord" data-code="Begrepp">
+  <h3>Lånord</h3><p class="def" data-back>Ord som lånats in från andra språk, t.ex. cringe (engelska) och wallah (arabiska).</p><p class="tk" data-back><span class="hand">Knep</span> Ordet på språkbyte</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-fackspraak" data-card data-group="begrepp" data-front="Fackspråk" data-code="Begrepp">
+  <h3>Fackspråk</h3><p class="def" data-back>Särskilda ord och uttryck inom ett yrke eller ämne, t.ex. läkares eller juristers.</p><p class="tk" data-back><span class="hand">Knep</span> Yrkets språk</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-oppen" data-card data-group="begrepp" data-front="Öppen prestige" data-code="Begrepp">
+  <h3>Öppen prestige</h3><p class="def" data-back>Status hos språkbruk som samhället officiellt anser fint, t.ex. standardspråk.</p><p class="tk" data-back><span class="hand">Knep</span> På scenen</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-dold" data-card data-group="begrepp" data-front="Dold prestige" data-code="Begrepp">
+  <h3>Dold prestige</h3><p class="def" data-back>Status inom gruppen hos språkbruk som inte räknas som fint, t.ex. slang och dialekt.</p><p class="tk" data-back><span class="hand">Knep</span> Bakom scenen</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-formellt" data-card data-group="begrepp" data-front="Formellt språk" data-code="Begrepp">
+  <h3>Formellt språk</h3><p class="def" data-back>Vårdat språk för officiella situationer: hela meningar, korrekt grammatik, lite slang.</p><p class="tk" data-back><span class="hand">Knep</span> Skjortan</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-informellt" data-card data-group="begrepp" data-front="Informellt språk" data-code="Begrepp">
+  <h3>Informellt språk</h3><p class="def" data-back>Avslappnat språk med vänner och familj: talspråk, slang, förkortningar.</p><p class="tk" data-back><span class="hand">Knep</span> Mjukisbyxorna</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-kodvaxling" data-card data-group="begrepp" data-front="Kodväxling" data-code="Begrepp">
+  <h3>Kodväxling</h3><p class="def" data-back>Att växla mellan språkstilar (eller språk) beroende på situation och mottagare.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets växellåda</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-talsprak" data-card data-group="begrepp" data-front="Talspråk och skriftspråk" data-code="Begrepp">
+  <h3>Talspråk och skriftspråk</h3><p class="def" data-back>Talspråk är det vi säger (ofta ofullständigt och informellt), skriftspråk det vi skriver (mer formellt). Digital kommunikation blandar dem.</p><p class="tk" data-back><span class="hand">Knep</span> Chatten = tal i skrift</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div></div>
+</section>
+
+<section class="part" id="kvallen">
+  <div class="part-head"><p class="eyebrow">★ Sista kvällen</p><h2>Kvällen före provet</h2><p class="sub">Kan du förklara varje ruta högt på 20 sekunder? Då är du redo.</p></div>
+
+<h3 class="h-mid">Lekt-familjen: vad hör ihop med vad?</h3>
+<div class="tbl-wrap"><table class="mini">
+<tr><td class="sig">Idiolekt</td><td>Du, din personliga röst. Summan av allt nedan.</td></tr>
+<tr><td class="sig">Dialekt</td><td><b>Plats.</b> Lokal → regional → regionalt standardspråk → neutralt standardspråk. Dialektutjämning drar nedåt.</td></tr>
+<tr><td class="sig">Sociolekt</td><td><b>Social grupp.</b> Yrke, utbildning, intressen. Etnolekt är en sort.</td></tr>
+<tr><td class="sig">Kronolekt</td><td><b>Ålder.</b> Ungdomar, äldre, generationer.</td></tr>
+</table></div>
+
+<div class="hooks">
+  <div class="k-e"><b>Språkets fingeravtryck</b>Idiolekt: unik, formad av plats och sällskap.</div>
+  <div class="k-e"><b>Klädkod</b>Du anpassar språket efter situation och mottagare.</div>
+  <div class="k-e"><b>Dialekttrappan</b>By → landsdel → accent → ingen accent. Utjämning = rulltrappan.</div>
+  <div class="k-e"><b>Bevara = dokumentera + använda</b>Dialekter: kultur och identitet, men språk lever.</div>
+  <div class="k-e"><b>Plats, sällskap, tid</b>Dialekt, sociolekt, kronolekt.</div>
+  <div class="k-e"><b>Färskvara</b>Slang: informell, kommer och går, lån, nya betydelser, nybildningar.</div>
+  <div class="k-e"><b>”Brukar”, inte ”är”</b>Kön: tendenser, och andra faktorer är viktigare.</div>
+  <div class="k-e"><b>Scen och bakom scenen</b>Öppen prestige = standard. Dold prestige = gängets språk.</div>
+  <div class="k-e"><b>Skjorta och mjukisbyxor</b>Formellt och informellt: rätt stil för rätt tillfälle.</div>
+  <div class="k-e"><b>Tal i skrift</b>Chatt: förkortningar, emojis, lån, snabb slang.</div>
+  <div class="k-h"><b>Förändras ≠ försämras</b>Språk har alltid förändrats. Välj rätt stil.</div>
+  <div class="k-h"><b>Variationen flyttar</b>Från plats (dialekt) till grupp och ålder (sociolekt, kronolekt).</div>
+  <div class="k-h"><b>Båda prestigerna</b>Öppen drar mot standard. Dold bromsar och skapar nytt.</div>
+</div>
+
+<div class="two">
+  <div class="panel"><h3>Svarsmall för åsiktsfrågor</h3>
+    <ul class="checks">
+      <li><b>Ståndpunkt</b>: ”Jag tycker att …”</li>
+      <li><b>Två argument</b> med varsitt exempel</li>
+      <li><b>Motargument</b>: ”Å andra sidan …”</li>
+      <li><b>Rätt begrepp</b>: sociolekt, kronolekt, dialektutjämning, prestige</li>
+      <li><b>Slutsats</b>: ”Därför …”</li>
+    </ul></div>
+  <div class="panel"><h3>Ord som visar att du tänker</h3>
+    <p class="signal"><span>eftersom</span><span>vilket leder till</span><span>därför</span><span>å ena sidan</span><span>å andra sidan</span><span>däremot</span><span>till exempel</span><span>samtidigt</span><span>i slutändan</span></p>
+    <p class="muted small">Frågorna 4, 5 och 13 är åsiktsfrågor. Det är där högre betyg avgörs.</p></div>
+</div>
+  <p class="intro">Lycka till! Du kan redan mer än du tror, nu ska du bara plocka fram det.</p>
+</section>
+
+<p class="foot">Byggd från instuderingsfrågorna 1–13 till ”Olika sidor av språket”. Svaren är exempelsvar och förklaringar av begreppen; jag har inte haft tillgång till läroboken, så kolla alltid mot <b>bokens egna definitioner</b> och använd dem om de skiljer sig. Skriv svaren med egna ord. Du får tycka vad du vill i åsiktsfrågorna.</p>
+</div>
+</main>
+
+<section id="forhor" class="quiz" hidden>
+  <div class="inner">
+    <h2>Förhör</h2>
+    <p class="muted">Säg svaret högt innan du vänder kortet. Röda kort kommer först, sedan gula. Kort som lyser grönt försvinner ur högen.</p>
+    <div class="qcontrols">
+      <div class="qparts" id="qparts" role="group" aria-label="Välj urval"></div>
+      <div class="qopts"><button type="button" class="pill" id="qshuf">Blanda</button></div>
+    </div>
+    <div class="qprog"><span id="qcount"></span><div class="tbar"><i class="g" id="qbar"></i></div></div>
+    <div class="card" id="qcard" tabindex="0" role="button" aria-live="polite"></div>
+    <div class="qactions" id="qactions"></div>
+    <button type="button" class="linkbtn" id="qreset">Släck lamporna i urvalet</button>
+  </div>
+</section>
+
+<script>
+(function(){
+  var KEY='sprak-lampor-v1', L={};
+  try{ L=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ L={}; }
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(L)); }catch(e){} }
+  var cards=[].slice.call(document.querySelectorAll('[data-card]'));
+  function paint(el){
+    var v=L[el.id]||'';
+    if(v) el.setAttribute('data-light', v); else el.removeAttribute('data-light');
+    el.querySelectorAll('.lights button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-v')===v ? 'true':'false'); });
+  }
+  function setLight(id, v){ if(v) L[id]=v; else delete L[id]; save(); var el=document.getElementById(id); if(el) paint(el); tally(); }
+  cards.forEach(paint);
+  document.addEventListener('click', function(e){
+    var b=e.target.closest('#las .lights button'); if(!b) return;
+    var c=b.closest('[data-card]'); var v=b.getAttribute('data-v');
+    setLight(c.id, L[c.id]===v ? '' : v);
+  });
+
+  /* Lampräknare */
+  var tc=document.getElementById('tcount'), tb=document.getElementById('tbar');
+  function tally(){
+    var n={g:0,y:0,r:0}; cards.forEach(function(c){ var v=L[c.id]; if(n[v]!=null) n[v]++; });
+    var tot=cards.length, none=tot-n.g-n.y-n.r;
+    tc.innerHTML='<span class="g"><i></i>'+n.g+' kan</span><span class="y"><i></i>'+n.y+' osäker</span><span class="r"><i></i>'+n.r+' kan inte</span><span class="o"><i></i>'+none+' omarkerade av '+tot+'</span>';
+    tb.innerHTML='<i class="g" style="width:'+(n.g/tot*100)+'%"></i><i class="y" style="width:'+(n.y/tot*100)+'%"></i><i class="r" style="width:'+(n.r/tot*100)+'%"></i>';
+  }
+  tally();
+  var gom=document.getElementById('gom');
+  gom.addEventListener('click', function(){ var on=!document.body.classList.contains('gom'); document.body.classList.toggle('gom', on); gom.setAttribute('aria-pressed', on?'true':'false'); });
+  var allHi=document.getElementById('allhi');
+  allHi.addEventListener('click', function(){ var open=allHi.getAttribute('aria-pressed')!=='true'; document.querySelectorAll('#las details.hi').forEach(function(d){ d.open=open; }); allHi.setAttribute('aria-pressed', open?'true':'false'); });
+  window.addEventListener('beforeprint', function(){ document.querySelectorAll('#las details').forEach(function(d){ d.open=true; }); });
+
+  /* Läs / Förhör */
+  var las=document.getElementById('las'), quiz=document.getElementById('forhor'), nav=document.getElementById('partnav');
+  var tL=document.getElementById('tab-las'), tF=document.getElementById('tab-forhor');
+  function mode(m, setHash){
+    las.hidden = m!=='las'; quiz.hidden = m!=='forhor'; nav.hidden = m!=='las';
+    tL.setAttribute('aria-pressed', m==='las'); tF.setAttribute('aria-pressed', m==='forhor');
+    if(m==='forhor') build();
+    if(setHash){ try{ history.replaceState(null,'', m==='forhor' ? '#forhor' : '#start'); }catch(e){} window.scrollTo(0,0); }
+  }
+  tL.addEventListener('click', function(){ mode('las', true); });
+  tF.addEventListener('click', function(){ mode('forhor', true); });
+
+  var links={}; nav.querySelectorAll('a').forEach(function(a){ links[a.getAttribute('href').slice(1)]=a; });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(ents){
+      ents.forEach(function(e){
+        if(!e.isIntersecting) return;
+        Object.keys(links).forEach(function(k){ links[k].classList.toggle('on', k===e.target.id); });
+        var a=links[e.target.id]; if(a){ try{ nav.scrollTo({left:a.offsetLeft-12, behavior:'auto'}); }catch(err){ nav.scrollLeft=a.offsetLeft-12; } }
+      });
+    },{rootMargin:'-35% 0px -60% 0px'});
+    document.querySelectorAll('.part').forEach(function(s){ io.observe(s); });
+  }
+
+  /* Förhör */
+  var GROUPS=[['alla','Alla'],['du','Du och andra'],['dialekt','Dialekter'],['grupp','Grupper'],['sit','Situation och nutid'],['begrepp','Begrepp']];
+  var GNAME={du:'Du och andra',dialekt:'Dialekter',grupp:'Grupper',sit:'Situation och nutid',begrepp:'Begrepp'};
+  var all=cards.map(function(el){
+    var back=document.createElement('div');
+    el.querySelectorAll('[data-back]').forEach(function(n){ var c=n.cloneNode(true); c.removeAttribute('data-back'); c.querySelectorAll('.fig,.figrow .fig-kol,.figrow .fig-mid,svg').forEach(function(f){ f.remove(); }); back.appendChild(c); });
+    return { id:el.id, group:el.getAttribute('data-group'), code:el.getAttribute('data-code'), front:el.getAttribute('data-front'), back:back.innerHTML };
+  });
+  var group='alla', shuffled=false, deck=[], i=0, shown=false, resetArmed=false;
+  var card=document.getElementById('qcard'), acts=document.getElementById('qactions'), qparts=document.getElementById('qparts');
+  var qshuf=document.getElementById('qshuf'), qcount=document.getElementById('qcount'), qreset=document.getElementById('qreset');
+  GROUPS.forEach(function(g){
+    var b=document.createElement('button'); b.type='button'; b.className='pill'; b.textContent=g[1];
+    b.setAttribute('aria-pressed', g[0]==='alla');
+    b.addEventListener('click', function(){ group=g[0]; qparts.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x===b); }); build(); });
+    qparts.appendChild(b);
+  });
+  qshuf.addEventListener('click', function(){ shuffled=true; build(); });
+  qreset.addEventListener('click', function(){
+    if(!resetArmed){ resetArmed=true; qreset.textContent='Tryck igen för att släcka alla lampor i urvalet'; setTimeout(function(){ resetArmed=false; qreset.textContent='Släck lamporna i urvalet'; }, 4000); return; }
+    pool().forEach(function(c){ delete L[c.id]; var el=document.getElementById(c.id); if(el) paint(el); });
+    save(); tally(); resetArmed=false; qreset.textContent='Släck lamporna i urvalet'; build();
+  });
+  function pool(){ return all.filter(function(c){ return group==='alla' || c.group===group; }); }
+  function build(){
+    deck=pool().filter(function(c){ return L[c.id]!=='g'; });
+    var w={r:0,y:1,'':2}; deck.sort(function(a,b){ return (w[L[a.id]||'']) - (w[L[b.id]||'']); });
+    if(shuffled){ for(var k=deck.length-1;k>0;k--){ var j=Math.floor(Math.random()*(k+1)); var t=deck[k]; deck[k]=deck[j]; deck[j]=t; } }
+    i=0; shown=false; render();
+  }
+  function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+  function btn(txt, cls, fn){ var b=el('button','btn '+(cls||''),txt); b.type='button'; b.addEventListener('click', function(ev){ ev.stopPropagation(); fn(); }); return b; }
+  function render(){
+    var p=pool(), g=p.filter(function(c){ return L[c.id]==='g'; }).length;
+    qcount.textContent='Grönt på '+g+' av '+p.length+' kort';
+    document.getElementById('qbar').style.width=(p.length? Math.round(g/p.length*100):0)+'%';
+    card.innerHTML=''; acts.innerHTML=''; card.classList.remove('done');
+    if(!deck.length || i>=deck.length){
+      card.classList.add('done');
+      var left=p.filter(function(c){ return L[c.id]!=='g'; }).length;
+      if(left===0){ card.appendChild(el('p','front','Allt lyser grönt!')); card.appendChild(el('p','muted','Byt urval eller släck lamporna och kör igen.')); }
+      else { card.appendChild(el('p','front','Varvet är klart')); card.appendChild(el('p','muted', left+' kort kvar som inte lyser grönt.')); acts.appendChild(btn('Kör ett varv till','primary', function(){ shuffled=true; build(); })); }
+      return;
+    }
+    var c=deck[i], cur=L[c.id];
+    card.appendChild(el('p','meta', c.code+' · '+GNAME[c.group]+' · '+(i+1)+' av '+deck.length+(cur==='r'?' · röd':cur==='y'?' · gul':'')));
+    card.appendChild(el('p','front', c.front));
+    if(shown){
+      var back=el('div','back'); back.innerHTML=c.back;
+      var go=el('a','goto','Läs hela svaret i Läs-läget'); go.href='#'+c.id;
+      go.addEventListener('click', function(ev){ ev.preventDefault(); ev.stopPropagation(); mode('las', false); try{ history.replaceState(null,'','#'+c.id); }catch(e){} var t=document.getElementById(c.id); if(t){ if(t.tagName==='DETAILS') t.open=true; t.scrollIntoView(); } });
+      back.appendChild(go);
+      card.appendChild(back);
+      acts.appendChild(btn('Kan inte','r', function(){ next('r'); }));
+      acts.appendChild(btn('Osäker','y', function(){ next('y'); }));
+      acts.appendChild(btn('Kan','g', function(){ next('g'); }));
+    } else {
+      card.appendChild(el('p','ask', c.group==='begrepp' ? 'Förklara ordet högt med egna ord.' : 'Säg svaret högt innan du vänder kortet.'));
+      card.appendChild(el('p','hint','Tryck på kortet för att vända det'));
+      acts.appendChild(btn('Visa svaret','primary', reveal));
+    }
+  }
+  function reveal(){ if(!shown && deck.length && i<deck.length){ shown=true; render(); } }
+  function next(v){ var c=deck[i]; setLight(c.id, v); i++; shown=false; render(); }
+  card.addEventListener('click', function(e){ if(e.target.closest('a')) return; reveal(); });
+  card.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); reveal(); } });
+
+  if(location.hash==='#forhor') mode('forhor', false);
+  else if(location.hash.length>1){ var t=document.getElementById(location.hash.slice(1)); if(t && t.tagName==='DETAILS') t.open=true; }
+})();
+</script>
+<script>
+/* Hård refresh: hämtar sidan och dess stilmallar förbi webbläsarens cache, rensar eventuella cache-lager och laddar om. */
+(function(){
+  var b=document.getElementById('refresh'); if(!b) return;
+  b.addEventListener('click', function(){
+    if(b.disabled) return;
+    b.disabled=true; b.classList.add('busy');
+    var urls=[location.href.split('#')[0]];
+    [].forEach.call(document.querySelectorAll('link[rel="stylesheet"][href]'), function(l){ if(l.href.indexOf(location.origin)===0) urls.push(l.href); });
+    var jobs=urls.map(function(u){ return fetch(u,{cache:'reload'}).catch(function(){}); });
+    if(window.caches && caches.keys) jobs.push(caches.keys().then(function(ks){ return Promise.all(ks.map(function(k){ return caches.delete(k); })); }).catch(function(){}));
+    if(navigator.serviceWorker && navigator.serviceWorker.getRegistrations) jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){ return Promise.all(rs.map(function(r){ return r.unregister(); })); }).catch(function(){}));
+    Promise.all(jobs).then(function(){ location.reload(); });
+    setTimeout(function(){ location.reload(); }, 4000);
+  });
+})();
+</script>
+</body>
+</html>
