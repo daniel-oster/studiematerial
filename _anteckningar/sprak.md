@@ -2,7 +2,7 @@
 
 Det här syns inte på sidan. Det är en överlämning till den som bygger vidare.
 
-Version 1, 2026-12-02.
+Version 2, 2026-12-02. Kortad från 19 till 8 PDF-sidor.
 
 ## Vad det är
 
@@ -22,10 +22,18 @@ Lärarens frågedokument (frågorna 1–13). Sarahs egna svar på fråga 1–9 f
 | 2 Dialekter | `#del2` | 3–5 | F3–F5 |
 | 3 Grupper | `#del3` | 6–9 | F6–F9 |
 | 4 Situation och nutid | `#del4` | 10–13 | F10–F13 |
-| 5 Begrepp | `#begrepp` | 20 ord | `b-<ord>` |
+| 5 Begrepp | `#begrepp` | 8 ord som inte har en egen fråga | `b-<ord>` |
 | Kvällen före | `#kvallen` | – | – |
 
-Fråga 4, 5 och 13 är åsiktsfrågor: E-svaret är ett exempelsvar med ståndpunkt, argument, motargument och slutsats, och högre nivå ger argumentbank.
+Fråga 4, 5 och 13 är åsiktsfrågor: E-svaret är ett kort exempelsvar, och svarsmallen står en gång i Kvällen före.
+
+## Version 2: vad som kortades
+
+- Högre nivå har högst 2–3 steg per fråga, utan korshänvisningar.
+- Rutorna per fråga är borttagna utom där de rättar fel (nu inne i högre nivå).
+- Begreppen som redan är egna frågor (idiolekt, sociolekt, slang, prestige …) är borttagna ur ordlistan.
+- Kvällen före har 8 knep i stället för 13.
+- Utskrift: delarna börjar inte på ny sida (bara Kvällen före), en rubrik hålls ihop med första kortet, kort delas inte, och texten är något mindre.
 
 ## Rättelser av vanliga fel i Sarahs svar (i "Tre saker att vara noga med" m.fl.)
 

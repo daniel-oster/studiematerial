@@ -371,7 +371,10 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
 
 /* Sidbrytningar i PDF:en: varje del på ny sida, rubriker hålls ihop med det som följer, rutor delas inte */
 @media print{
-  body{font-size:10pt}
+  html{font-size:14px}
+  body{font-size:9.3pt}
+  .item{padding-block:.6rem!important}
+  .knep{margin:.35rem 0!important}
   .challenge{font-size:.94em;padding-block:.8rem}
   .challenge .knep,.challenge .why{font-size:.9em}
   .challenge .knep{margin-bottom:.5rem}
@@ -382,7 +385,14 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
   .h-mid+dl{break-after:avoid}
   .route-h,.route-sub,.route{display:none!important}
   .hero{padding-top:0;padding-bottom:0}
-  .part{break-before:page;padding-top:0}
+  .part{padding-top:1.4rem}
+  #kvallen{break-before:page}
+  .keep,.item{break-inside:avoid}
+  .levels{display:none!important}
+  .terms{grid-template-columns:1fr 1fr;gap:.4rem}
+  .term{padding:.45rem .65rem}
+  .term h3{font-size:1rem;margin-bottom:.1rem}
+  .term .def{font-size:.85rem;margin:0}
   .part-head,.gk,.intro,.h-mid,.h-mid+p,.h-mid+ol{break-after:avoid}
   .compare,.cmp,.two,.panel,.domino li,.four,.tarta,.hooks div,.nums div,.box,.knep,.tbl-wrap,table tr,.hi-body li,.levels div,.term{break-inside:avoid}
   .item{padding-block:1rem}
@@ -444,7 +454,7 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
     <nav class="partnav" id="partnav" aria-label="Delar">
       <a href="#del1"><b>1</b>Du och andra</a>
       <a href="#del2"><b>2</b>Dialekter</a>
-      <a href="#del3"><b>3</b>Grupper</a>
+      <a href="#del3"><b>3</b>Grupp och ålder</a>
       <a href="#del4"><b>4</b>Situation och nutid</a>
       <a href="#begrepp"><b>5</b>Begrepp</a>
       <a href="#kvallen"><b>★</b>Kvällen före</a>
@@ -457,18 +467,16 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
 <section class="hero" id="start">
   <p class="eyebrow">Svenska · Olika sidor av språket</p>
   <h1>Olika sidor <span>av språket</span></h1>
-  <p class="lead">Allt du ska kunna inför provet om hur språket varierar. Varje instuderingsfråga får ett kort svar för E, ett svar i flera steg för högre betyg och ett minnesknep.</p>
+  <p class="lead">Alla 13 instuderingsfrågor med ett kort svar för E, lite mer för högre betyg och ett minnesknep.</p>
   <p class="pdflink" id="pdflink"><a href="olika-sidor-av-spraket.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↓</span> Öppna plugghäftet som PDF (för att skriva ut)</a></p>
   <ul class="howto">
-    <li>Läs E-svaret och säg det högt med egna ord. Skriv det sedan i ditt eget dokument med egna formuleringar.</li>
-    <li>Fäll ut ”Högre nivå” när E sitter. Där förklaras sambanden i flera steg.</li>
-    <li>Tänd en lampa på varje fråga: grön = kan, gul = osäker, röd = kan inte än. Plugga rött först.</li>
-    <li>Testa dig i Förhör. Lamporna följer med, och kort som lyser grönt försvinner ur högen.</li>
-    <li>Kvällen före provet: läs sista delen. Alla knep får plats på en sida.</li>
+    <li>Läs E-svaret och säg det högt med egna ord. Fäll ut ”Högre nivå” när det sitter.</li>
+    <li>Tänd en lampa på varje fråga och plugga de röda först. Testa dig i Förhör.</li>
+    <li>Kvällen före provet: läs sista delen.</li>
   </ul>
   <div class="levels">
     <div><span class="tag tag-e" style="--acc:var(--moss)">E-nivå · grunden</span><br>Det du <b>måste</b> kunna. Kort och exakt, med de viktigaste orden markerade.</div>
-    <div><span class="tag tag-h" style="--acc:var(--plum)">Högre nivå · samband</span><br>Samma sak i <b>flera steg</b>: orsak, följd, motargument och slutsats.</div>
+    <div><span class="tag tag-h" style="--acc:var(--plum)">Högre nivå · samband</span><br>Samma sak med <b>orsaker och motargument</b>.</div>
     <div><span class="hand" style="--acc:var(--ink)">Minnesknep</span><br>En bild eller ramsa som får det att fastna. Ju fånigare, desto bättre.</div>
   </div>
   <div class="tally" aria-live="polite">
@@ -483,78 +491,80 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
   </div>
 
   <h2 class="route-h">Vägen genom provet</h2>
-  <p class="route-sub">Fyra delar, en ordlista och en sista kväll. Ta dem i ordning.</p>
+  <p class="route-sub">Fyra delar, en ordlista och en sista kväll.</p>
   <ol class="route">
     <li><a href="#del1"><span class="dot">1</span><span><span class="q">Hur pratar jag, och varför ändrar jag mig?</span><span class="t">Idiolekt och att anpassa språket</span></span></a></li>
     <li><a href="#del2"><span class="dot">2</span><span><span class="q">Hur pratar man olika på olika platser?</span><span class="t">Dialekter, dialektutjämning, standardspråk och dialekternas framtid</span></span></a></li>
     <li><a href="#del3"><span class="dot">3</span><span><span class="q">Hur skiljer sig språket mellan människor?</span><span class="t">Sociolekt, kronolekt, slang och kön</span></span></a></li>
     <li><a href="#del4"><span class="dot">4</span><span><span class="q">När använder vi vilket språk?</span><span class="t">Prestige, formellt och informellt, digitalt språk och språkets utveckling</span></span></a></li>
-    <li><a href="#begrepp"><span class="dot">5</span><span><span class="q">Kan jag orden?</span><span class="t">20 begrepp med minnesknep</span></span></a></li>
+    <li><a href="#begrepp"><span class="dot">5</span><span><span class="q">Kan jag orden?</span><span class="t">8 begrepp</span></span></a></li>
     <li><a href="#kvallen"><span class="dot">★</span><span><span class="q">Kvällen före provet</span><span class="t">Allt på en sida</span></span></a></li>
   </ol>
 </section>
 
 <section class="part" id="del1">
-  <div class="part-head"><p class="eyebrow">Del 1</p><h2>Du och andra</h2><p class="sub">Hur pratar jag, och varför ändrar jag mig?</p><span class="facit">Instuderingsfråga 1–2</span></div>
+<div class="keep">
+  <div class="part-head"><p class="eyebrow">Del 1</p><h2>Du och andra</h2><span class="facit">Fråga 1–2</span></div>
 <div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Ingen pratar som någon annan, och du pratar olika med olika människor.</mark></p></div>
-
-<article class="item" id="F1" data-card data-group="du" data-front="Vad menas med idiolekt, och vad påverkar en persons idiolekt?" data-code="F1">
+<article class="item" id="F1" data-card data-group="du" data-front="Vad menas med idiolekt, och vad påverkar den?" data-code="F1">
   <div class="num"><b>F1</b>fråga&nbsp;1</div>
   <div class="body">
-    <h3>Vad menas med idiolekt, och vad påverkar en persons idiolekt?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Idiolekt</b> är <mark>en enskild människas eget, unika sätt att tala</mark> (och skriva): hens ord, uttal, uttryck och favoritfraser. Ingen pratar exakt likadant som någon annan.
- <br>Det som påverkar idiolekten är bland annat <b>geografiska faktorer</b> (var du bor och vuxit upp, alltså din dialekt) och <b>sociala faktorer</b> (vem du umgås med: familj, vänner, skola, jobb). Även <b>ålder, utbildning och intressen</b> spelar in.</div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Idiolekt = språkets fingeravtryck.</b> <i>Idios</i> betyder ”egen” på grekiska. Din idiolekt är ditt eget fingeravtryck: den liknar andras, men ingen har exakt samma.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Din idiolekt är <b>summan av alla påverkningar</b> på dig: din dialekt, din sociolekt, din kronolekt och dina personliga vanor (t.ex. att säga ”liksom” eller ”typ” ofta).</li><li>Den är <b>inte fast</b>. Den förändras genom livet när du flyttar, byter vänkrets eller börjar jobba.</li><li>Alla andra ”-lekter” (dialekt, sociolekt, kronolekt) är i grunden <b>gemensamma drag hos många människors idiolekter</b>. Därför är idiolekten språkets minsta enhet.</li></ol></div></details>
+    <h3>Vad menas med idiolekt, och vad påverkar den?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Idiolekt</b> är <mark>en persons eget, unika sätt att tala</mark>. Den påverkas av <b>var du bor</b> och har vuxit upp (dialekt), <b>vilka du umgås med</b>, och av ålder, utbildning och intressen.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Språkets fingeravtryck.</b> Likt andras, men ingen har exakt samma.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Idiolekten är <b>summan</b> av din dialekt (plats), sociolekt (grupp), kronolekt (ålder) och dina personliga vanor, t.ex. att säga ”typ” ofta.</li><li>Den <b>förändras genom livet</b>, när du flyttar, byter vänner eller börjar jobba.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
-<article class="item" id="F2" data-card data-group="du" data-front="Hur anpassar man sitt sätt att prata efter vem man pratar med? Ge egna exempel." data-code="F2">
+</div>
+
+<article class="item" id="F2" data-card data-group="du" data-front="Hur anpassar man sitt sätt att prata efter vem man pratar med?" data-code="F2">
   <div class="num"><b>F2</b>fråga&nbsp;2</div>
   <div class="body">
-    <h3>Hur anpassar man sitt sätt att prata efter vem man pratar med? Ge egna exempel.</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Vi anpassar <mark>ordval, tonläge, slang och hur formellt vi låter</mark> efter <b>situationen</b> och <b>mottagaren</b>. Exempel:
+    <h3>Hur anpassar man sitt sätt att prata efter vem man pratar med?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Vi ändrar <mark>ordval, ton, slang och svordomar</mark> efter <b>vem</b> vi pratar med och <b>var</b> vi är. Exempel:
 <ul class="tight">
 <li><b>Kompisar:</b> högljudd, mycket slang, kanske svordomar.</li>
-<li><b>Hemma:</b> lugnare och mer avslappnad, färre svordomar.</li>
-<li><b>Någon äldre</b> (t.ex. mormor): du undviker slang och nya ord som hen inte förstår. Det handlar om olika <b>generationer</b>.</li>
-<li><b>Lärare eller chef:</b> du talar tydligare och artigare än med kompisar.</li>
+<li><b>Mormor:</b> ingen slang som hon inte förstår (annan generation).</li>
+<li><b>Lärare:</b> tydligare och artigare.</li>
 </ul></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Språkets klädkod.</b> Du byter språk som du byter kläder: mjukisbyxor hemma, skjorta på intervjun. Båda är du.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Vi anpassar oss för att <b>bli förstådda</b>, visa <b>respekt</b> och <b>höra till</b> gruppen.</li><li>Att växla mellan stilar (eller mellan språk) kallas <b>kodväxling</b>. Det är ingen falskhet utan en <b>språklig förmåga</b>: du vet vad som passar var.</li><li>Det hänger ihop med <b>formellt och informellt språk</b> (F11) och med <b>öppen och dold prestige</b> (F10).</li></ol><div class="box note"><strong>Skriv dina egna tre exempel</strong><p>Använd mallen: <b>Situation</b> (var?) → <b>mottagare</b> (vem?) → <b>hur språket ändras</b> (ord, ton, slang) → <b>varför</b>. Ett exempel från skolan, ett från hemma och ett från sociala medier ger bredd.</p></div></div></details>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Språkets klädkod:</b> mjukisbyxor hemma, skjorta på intervjun. Båda är du.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Vi anpassar oss för att <b>bli förstådda</b>, visa <b>respekt</b> och <b>höra till</b>.</li><li>Att växla stil kallas <b>kodväxling</b>. Det är inte falskt, det är en <b>språklig förmåga</b>.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
 </section>
 <section class="part" id="del2">
-  <div class="part-head"><p class="eyebrow">Del 2</p><h2>Dialekter</h2><p class="sub">Hur pratar man olika på olika platser?</p><span class="facit">Instuderingsfråga 3–5</span></div>
-<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Dialekter hör ihop med plats. Utjämningen drar mot standardspråk, men variationen lever vidare.</mark></p></div>
-
-<article class="item" id="F3" data-card data-group="dialekt" data-front="Dialekter: lokal dialekt, dialektutjämning, regional dialekt, regionalt standardspråk och neutralt standardspråk" data-code="F3">
+<div class="keep">
+  <div class="part-head"><p class="eyebrow">Del 2</p><h2>Dialekter</h2><span class="facit">Fråga 3–5</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Dialekt hör ihop med plats. Utjämningen drar mot standardspråk.</mark></p></div>
+<article class="item" id="F3" data-card data-group="dialekt" data-front="Dialekter och begreppen kring dem" data-code="F3">
   <div class="num"><b>F3</b>fråga&nbsp;3</div>
   <div class="body">
-    <h3>Dialekter: lokal dialekt, dialektutjämning, regional dialekt, regionalt standardspråk och neutralt standardspråk</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p><b>Dialekt</b> är språkvariation som hör ihop med <mark>en plats</mark>. Dialekter skiljer sig åt i <b>uttal</b> (inklusive satsmelodi), <b>ordförråd</b> och <b>böjningsformer</b>. Begreppen hänger ihop som en trappa, från litet och gammalt till stort och neutralt:</p>
+    <h3>Dialekter och begreppen kring dem</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p><b>Dialekt</b> = språk som hör ihop med <mark>en plats</mark>. Skillnaderna syns i <b>uttal</b>, <b>ord</b> och <b>böjningar</b>. Begreppen bildar en trappa:</p>
 <div class="tbl-wrap"><table class="mini">
-<tr><td class="sig">1<br><small>minst</small></td><td><b>Lokal dialekt</b>: talas i ett <mark>litet område</mark>, t.ex. en by eller socken. Har många särdrag i ord, böjningar och uttal. Talas idag mest av äldre människor.</td></tr>
-<tr><td class="sig">2</td><td><b>Regional dialekt</b>: talas i en <mark>större landsdel</mark>, t.ex. skånska eller norrländska. Tydliga dialektdrag finns kvar.</td></tr>
-<tr><td class="sig">3</td><td><b>Regionalt standardspråk</b>: <mark>standardspråk med regional accent</mark>. De flesta svenskar talar så idag. Man förstår alla, men hör var någon kommer ifrån, mest på uttal och satsmelodi.</td></tr>
-<tr><td class="sig">4<br><small>störst</small></td><td><b>Neutralt standardspråk</b>: svenska <mark>utan regionala drag</mark>, som i nyheterna. Ligger nära skriftspråket.</td></tr>
+<tr><td class="sig">1</td><td><b>Lokal dialekt</b>: ett <mark>litet område</mark>, t.ex. en by. Talas idag mest av äldre.</td></tr>
+<tr><td class="sig">2</td><td><b>Regional dialekt</b>: en <mark>landsdel</mark>, t.ex. skånska. Tydliga dialektord finns kvar.</td></tr>
+<tr><td class="sig">3</td><td><b>Regionalt standardspråk</b>: <mark>standardspråk med regional accent</mark>. Så talar de flesta idag.</td></tr>
+<tr><td class="sig">4</td><td><b>Neutralt standardspråk</b>: <mark>ingen regional accent</mark>, som i nyheterna. Nära skriftspråket.</td></tr>
 </table></div>
-<p><b>Dialektutjämning</b> är att <mark>skillnaderna mellan dialekterna blir mindre</mark>. Det är därför människor tar steg nedåt i trappan: från lokal dialekt mot standardspråk.</p></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Dialekttrappan.</b> By → landsdel → landsdel med accent → ingen accent. <b>Dialektutjämning är rulltrappan</b> som tar alla nedåt.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Varför sker dialektutjämning?</b> Flyttning och <b>urbanisering</b> blandar människor, <b>skolan</b> och utbildning lär ut standardspråk, och <b>radio, tv och internet</b> gör att alla hör samma språk.</li><li>Förr talade de flesta en <b>lokal dialekt</b>. Idag talar de flesta <b>regionalt standardspråk</b>, och lokala dialekter är sällsynta.</li><li>Dialektdragen finns ändå kvar, mest i <b>uttal och satsmelodi</b>, och det är det som gör att vi kan höra var någon kommer ifrån.</li></ol><div class="box note"><strong>Tre saker att vara noga med</strong><p><b>1.</b> Ordet är <b>dialektutjämning</b> (inte ”dialektjustering”). <b>2.</b> Blanda inte ihop regional dialekt och regionalt standardspråk: den regionala dialekten har kvar tydliga dialektord och böjningsformer, regionalt standardspråk har främst kvar accent. <b>3.</b> Neutralt standardspråk är <i>talat</i> språk utan regionala drag som ligger nära skriftspråket. <b>Kolla bokens egna formuleringar</b> och använd dem om de skiljer sig lite från mina.</p></div></div></details>
+<p><b>Dialektutjämning</b> = skillnaderna mellan dialekterna <mark>blir mindre</mark>. Den flyttar folk nedåt i trappan.</p></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Dialekttrappan:</b> by → landsdel → accent → ingen accent. Utjämningen är rulltrappan nedåt.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Orsaker till utjämningen:</b> flyttning till städer, skolan, och radio, tv och internet där alla hör samma språk.</li><li><b>Skilj på 2 och 3:</b> regional dialekt har kvar dialekt<i>ord</i> och böjningar, regionalt standardspråk har främst kvar <i>accenten</i>.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
+</div>
+
 <article class="item" id="F4" data-card data-group="dialekt" data-front="Är det viktigt att bevara dialekterna? Motivera." data-code="F4">
   <div class="num"><b>F4</b>fråga&nbsp;4</div>
   <div class="body">
     <h3>Är det viktigt att bevara dialekterna? Motivera.</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Det här är en <b>åsiktsfråga</b>: välj ståndpunkt, ge minst <b>två skäl</b> och nämn ett <b>motargument</b>. Exempelsvar:</p>
-<div class="model">Ja, jag tycker att det är värt att bevara dialekterna. De är en del av vår <mark>kultur och historia</mark>: gamla ord och uttryck berättar hur människor levde förr, och försvinner orden försvinner också kunskap. Dialekten är dessutom en del av många människors <mark>identitet</mark>. Å andra sidan behöver vi ett gemensamt språk för att förstå varandra, och språk förändras hela tiden. Därför bör vi bevara dialekter genom att <b>dokumentera och använda dem</b>, inte genom att tvinga någon att prata på ett visst sätt.</div></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Bevara = dokumentera + använda.</b> Ett språk bevaras i munnen på människor, inte i en glasmonter.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>För att bevara:</b> kulturarv, identitet och tillhörighet, språklig <b>variation och rikedom</b> (dialekter har ord för natur och yrken som standardspråket saknar), och forskning.</li><li><b>Nyans:</b> språk lever och förändras, och ingen kan tvinga människor att tala på ett visst sätt. Ett <b>gemensamt standardspråk</b> underlättar också kontakt över hela landet.</li><li><b>Hur kan man bevara?</b> Spela in och <b>dokumentera</b> dialekter i arkiv (t.ex. hos Institutet för språk och folkminnen), skriva ned lokala ord, använda dem i lokala medier och undervisning, och <b>visa stolthet</b> över sin dialekt.</li><li><b>Slutsats:</b> att bevara betyder att <b>skydda kunskapen</b> och ge människor rätt att tala sin dialekt, inte att förhindra utveckling.</li></ol><div class="box note"><strong>Du får tycka vad du vill</strong><p>Det finns inget rätt svar. Läraren bedömer <b>hur väl du motiverar</b>: ståndpunkt, skäl, exempel, motargument och slutsats. Skriv gärna ”Jag tycker inte att det är viktigt” om du tycker så, men motivera med mer än ”för mig spelar det ingen roll”, t.ex. att språk alltid förändrats.</p></div></div></details>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Åsiktsfråga, se svarsmallen i Kvällen före. Exempelsvar:</p>
+<div class="model">Ja, dialekterna är en del av vår <mark>kultur och historia</mark>, och för många en del av <mark>identiteten</mark>. Å andra sidan förändras språk alltid, och vi behöver ett gemensamt språk. Därför bör vi bevara dialekter genom att <b>dokumentera och använda</b> dem, inte genom att tvinga någon.</div></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Bevara = dokumentera + använda.</b></p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Fler argument för:</b> dialekter har ord för natur och yrken som standardspråket saknar. Försvinner orden försvinner kunskap.</li><li><b>Fler argument emot:</b> ingen kan tvinga folk att prata på ett visst sätt, och ett gemensamt standardspråk gör det lättare att förstå varandra.</li><li>Du får tycka nej. Motivera då med mer än ”det spelar ingen roll för mig”, t.ex. att språk alltid har förändrats.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
@@ -562,37 +572,36 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
   <div class="num"><b>F5</b>fråga&nbsp;5</div>
   <div class="body">
     <h3>Vad tror du om dialekternas framtid?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Börja med vad som <b>pågår</b> och dra sedan en <b>slutsats</b>. Exempelsvar:</p>
-<div class="model">Jag tror att de <mark>lokala dialekterna fortsätter att försvinna</mark>, eftersom vi flyttar mer och möter samma språk i skolan, tv och på nätet (dialektutjämning). Samtidigt tror jag att <mark>regionala drag lever kvar</mark> i uttal och satsmelodi, och att det uppstår <mark>nya sätt att prata</mark> bland unga, till exempel i storstäder och på sociala medier. De nya varianterna hör ihop med grupp och ålder snarare än plats.</div></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Gammalt går ned, nytt kommer upp.</b> Den lokala dialekten blir sällsynt, men språket slutar aldrig att variera.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Utjämningen fortsätter:</b> urbanisering, skola och media driver mot ett gemensamt standardspråk.</li><li><b>Motkrafter:</b> stolthet över hemorten, och sociala medier ger dialekter <b>synlighet</b> (många visar upp sin dialekt).</li><li><b>Nya varianter:</b> storstadsområden med många språk skapar nya <b>ungdomsspråk</b> och <b>etnolekter</b>. Sociala medier sprider slang snabbt.</li><li><b>Slutsats:</b> variationen försvinner inte, den <b>flyttar</b> från plats (dialekt) till grupp och ålder (sociolekt, kronolekt).</li></ol><div class="box note"><strong>Använd rätt ord</strong><p>Nya sätt att prata bland unga är oftast inte nya <b>dialekter</b> (som hör ihop med <i>plats</i>), utan <b>sociolekter</b>, <b>kronolekter</b> och <b>etnolekter</b>. Använder du de orden visar du att du kan begreppen.</p></div></div></details>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><div class="model">Jag tror att de <mark>lokala dialekterna försvinner</mark> eftersom vi flyttar mer och hör samma språk i skolan och på nätet. Men <mark>accenten lever kvar</mark>, och unga skapar <mark>nya sätt att prata</mark>, i storstäder och på sociala medier.</div></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Variationen flyttar:</b> från plats (dialekt) till grupp och ålder (sociolekt, kronolekt).</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Rätt ord:</b> nya sätt att prata bland unga är oftast inte nya <i>dialekter</i> (plats) utan <b>sociolekter, kronolekter och etnolekter</b>.</li><li><b>Motkraft:</b> stolthet över hemorten, och sociala medier visar upp dialekter.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
 </section>
 <section class="part" id="del3">
-  <div class="part-head"><p class="eyebrow">Del 3</p><h2>Grupper: social grupp, ålder och kön</h2><p class="sub">Hur skiljer sig språket mellan olika människor?</p><span class="facit">Instuderingsfråga 6–9</span></div>
-<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Dialekt = plats, sociolekt = grupp, kronolekt = ålder. Slang färgar dem alla.</mark></p></div>
-
+<div class="keep">
+  <div class="part-head"><p class="eyebrow">Del 3</p><h2>Grupp, ålder och kön</h2><span class="facit">Fråga 6–9</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Dialekt = plats, sociolekt = grupp, kronolekt = ålder.</mark></p></div>
 <article class="item" id="F6" data-card data-group="grupp" data-front="Vad menas med sociolekt?" data-code="F6">
   <div class="num"><b>F6</b>fråga&nbsp;6</div>
   <div class="body">
     <h3>Vad menas med sociolekt?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Sociolekt</b> är <mark>språkvariation som hör ihop med social grupp</mark>, inte med plats. Språket påverkas av <b>social bakgrund, utbildning, yrke och intressen</b>. Det syns i ordval, uttal och i hur mycket <b>slang och svordomar</b> man använder.
-<br><b>Exempel:</b> läkares och juristers <b>fackspråk</b>, snickares jargong, gamers eget språk, hiphop-språk.</div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Socio = sällskap.</b> Sociolekt är sällskapets språk: det du pratar med ”ditt gäng”, oavsett var du bor.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Sociolekter följer <b>grupptillhörighet</b>: yrke, utbildning, intressen, subkultur.</li><li>En person har flera ”lekter” samtidigt: en <b>dialekt</b> (plats), en <b>sociolekt</b> (grupp) och en <b>kronolekt</b> (ålder). Tillsammans med personliga vanor bildar de din <b>idiolekt</b>.</li><li><b>Etnolekt</b> är en särskild sorts sociolekt: språk som hör ihop med gemensam <b>etnisk bakgrund</b>, t.ex. det multietniska ungdomsspråk som växt fram i flerspråkiga storstadsområden.</li><li>Gruppens språk fungerar som en <b>markör</b>: det visar vilka som hör till och vilka som står utanför.</li></ol></div></details>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Sociolekt</b> = språk som hör ihop med <mark>social grupp</mark>, inte plats: social bakgrund, utbildning, yrke och intressen. Exempel: läkares fackspråk, gamers språk.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Socio = sällskap:</b> det du pratar med ditt gäng.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Språket visar <b>vilka som hör till</b> gruppen.</li><li><b>Etnolekt</b> är en sorts sociolekt som hör ihop med etnisk bakgrund, t.ex. ungdomsspråk i flerspråkiga förorter.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
+</div>
+
 <article class="item" id="F7" data-card data-group="grupp" data-front="Vad menas med kronolekt?" data-code="F7">
   <div class="num"><b>F7</b>fråga&nbsp;7</div>
   <div class="body">
     <h3>Vad menas med kronolekt?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Kronolekt</b> är <mark>språket inom en viss åldersgrupp</mark>, t.ex. hur ungdomar talar jämfört med äldre. Mellan generationerna skiljer sig <b>ordval, slang och uttryck</b>.
-<br><b>Exempel:</b> unga kan säga ”sus” och ”cringe” där äldre säger ”misstänkt” och ”pinsamt”.</div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Kronos = tid.</b> Kronolekt = tidens (ålderns) språk. Tänk <i>klockan</i>: vilken tid du är född i.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Ungdomar skapar ofta <b>nya ord och uttryck</b>, äldre håller kvar äldre ord.</li><li>Skillnader beror dels på <b>ålder</b> (ungdomsslang växer man ur), dels på <b>generation</b> (man tar med sig sitt språk genom livet).</li><li>Ibland sprids orden från unga till <b>alla åldrar</b>, och då förändras språket som helhet. Det är en av språkförändringens vägar.</li><li><b>Slang</b> (F8) är ofta en del av kronolekten, men begreppen är inte samma sak: kronolekt är hela <i>sättet att tala</i> i en åldersgrupp, slang är en sorts <i>ord</i>.</li></ol></div></details>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Kronolekt</b> = språket inom en <mark>åldersgrupp</mark>. Generationer använder olika ord: unga säger ”sus” och ”cringe”, äldre ”misstänkt” och ”pinsamt”.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Kronos = tid:</b> vilken tid du är född i.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Unga skapar nya ord. Ibland sprids de till <b>alla åldrar</b>, och då förändras språket.</li><li>Kronolekt är hela <i>sättet att tala</i> i en åldersgrupp. Slang (F8) är en sorts <i>ord</i>.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
@@ -600,190 +609,146 @@ table.grid4 th small{text-transform:none;letter-spacing:0;color:var(--muted);fon
   <div class="num"><b>F8</b>fråga&nbsp;8</div>
   <div class="body">
     <h3>Berätta om slangord.</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Slangord</b> är <mark>informella ord</mark> som inte hör hemma i vårdat språk, och som ofta används i en viss grupp (ofta unga). De dyker upp hela tiden. Många <b>försvinner snabbt</b>, men vissa <b>lever länge</b> och blir vanliga ord.
-<br>Slangord uppstår på tre sätt:
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Slang</b> = <mark>informella ord</mark>, ofta i en grupp. Många försvinner snabbt, några blir vanliga ord. Slang bildas genom:
 <ul class="tight">
-<li><b>Lånord</b> från andra språk, t.ex. engelska (”cringe”) och arabiska (”wallah”).</li>
-<li><b>Nya betydelser</b> för vanliga ord, t.ex. ”sjukt” eller ”fett” som förstärkning.</li>
-<li><b>Nybildningar</b> och förkortningar, t.ex. ”asg” och ”iaf”.</li>
+<li><b>lån</b> från andra språk: ”cringe”, ”wallah”</li>
+<li><b>ny betydelse</b> på gamla ord: ”sjukt bra”</li>
+<li><b>nya ord och förkortningar</b>: ”asg”, ”iaf”</li>
 </ul></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Slang = språkets färskvara.</b> Har bäst före-datum, och de flesta går ut fort.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Varför använder man slang?</b> För att <b>visa tillhörighet</b>, skilja sig från andra generationer, vara rolig och kreativ.</li><li>Slang är en del av <b>kronolekt</b> (ålder) och <b>sociolekt</b> (grupp). Ordet används för att markera ”vi”.</li><li>Slang är <b>inte fel</b>, den är bara <b>informell</b>: den passar i vänskapssamtal men sällan i en jobbansökan (F11).</li><li>Slang är <b>inte samma sak som svordomar</b>, även om de ofta nämns tillsammans. Svordomar är starka ord, slang är informella ord.</li></ol></div></details>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Slang är färskvara:</b> de flesta orden har kort bäst före-datum.</p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Slang visar <b>tillhörighet</b> och skiljer en grupp eller generation från andra.</li><li>Slang är <b>inte fel, bara informellt</b>: bra med kompisar, dåligt i en jobbansökan.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
-<article class="item" id="F9" data-card data-group="grupp" data-front="Språk och kön: finns det skillnader i hur män och kvinnor pratar?" data-code="F9">
+<article class="item" id="F9" data-card data-group="grupp" data-front="Finns det skillnader i hur män och kvinnor pratar?" data-code="F9">
   <div class="num"><b>F9</b>fråga&nbsp;9</div>
   <div class="body">
-    <h3>Språk och kön: finns det skillnader i hur män och kvinnor pratar?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Forskning har hittat <b>vissa tendenser</b>:
-<div class="tbl-wrap"><table class="mini">
-<tr><td class="sig">Kvinnor</td><td>oftare <mark>stödjer samtalet</mark> (”mm”, ”ja just det”), <b>lyssnar</b>, ställer <b>följdfrågor</b> och använder fler småord.</td></tr>
-<tr><td class="sig">Män</td><td>oftare <mark>avbryter</mark>, tar mer <b>talutrymme</b>, diskuterar och <b>tävlar</b> i samtal, använder fler <b>svordomar</b> och en hårdare, mer direkt ton. Det kopplas till föreställningar om <b>manlighet</b>.</td></tr>
-</table></div>
-<b>Men:</b> skillnaderna är <mark>tendenser, inte regler</mark>, och <b>andra faktorer är viktigare än kön</b>: t.ex. dialekt, ålder, social bakgrund och situation.</div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>”Brukar”, inte ”är”.</b> Skriv aldrig ”kvinnor pratar så och män pratar så”. Skriv ”kvinnor <i>brukar</i> oftare …”.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Skillnaderna inom gruppen är större än mellan grupperna.</b> Två killar kan prata mycket olika, och många kvinnor avbryter och svär.</li><li><b>Förklaring:</b> skillnaderna beror mer på <b>socialisering</b> och <b>förväntningar</b> (hur man tror att kvinnor och män ska låta) än på att man föds med olika språk.</li><li>Situationen spelar roll: i samtal med vänner pratar man annorlunda än i skolan, och samma person ändrar sig beroende på vem hen pratar med (F2).</li><li>Språket förändras också: skillnaderna minskar över tid, och nya ord som <b>hen</b> visar att vi diskuterar vad kön betyder för språket.</li></ol><div class="box note"><strong>Vanligt missförstånd</strong><p>Det är en myt att kvinnor <i>pratar mer</i> än män. I många studier tar män tvärtom mer talutrymme i blandade grupper. Skriv hellre att det handlar om <b>hur</b> man pratar (stödjande eller tävlande samtalsstil) än hur <b>mycket</b>.</p></div></div></details>
+    <h3>Finns det skillnader i hur män och kvinnor pratar?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Forskare har sett <mark>tendenser</mark>: kvinnor <b>stödjer samtalet</b> oftare (”mm”, följdfrågor), män <b>avbryter</b> och <b>tävlar</b> oftare och svär mer.
+<br><b>Men</b> andra saker påverkar <mark>mer än kön</mark>: dialekt, ålder, bakgrund och situation.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Skriv ”brukar”, inte ”är”.</b></p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Skillnaderna beror mer på <b>förväntningar</b> (hur man tror att kvinnor och män ska låta) än på biologi.</li><li><b>Myt:</b> att kvinnor pratar mer. I många studier tar män mer plats i blandade grupper.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
 </section>
 <section class="part" id="del4">
-  <div class="part-head"><p class="eyebrow">Del 4</p><h2>Språket i olika situationer och i nutid</h2><p class="sub">När, var och hur använder vi olika språk?</p><span class="facit">Instuderingsfråga 10–13</span></div>
-<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Du väljer stil efter situation. Digitala medier ger dig fler stilar, inte sämre språk.</mark></p></div>
-
+<div class="keep">
+  <div class="part-head"><p class="eyebrow">Del 4</p><h2>Situation och nutid</h2><span class="facit">Fråga 10–13</span></div>
+<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Du väljer stil efter situation. Nya stilar betyder inte sämre språk.</mark></p></div>
 <article class="item" id="F10" data-card data-group="sit" data-front="Vad är skillnaden mellan öppen och dold prestige?" data-code="F10">
   <div class="num"><b>F10</b>fråga&nbsp;10</div>
   <div class="body">
     <h3>Vad är skillnaden mellan öppen och dold prestige?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><div class="tbl-wrap"><table class="mini">
-<tr><td class="sig">Öppen<br>prestige</td><td>När man värderar ett språkbruk <mark>öppet och officiellt</mark> som ”fint” och ”rätt”: <b>standardspråk</b> och vårdat språk. Man lyfter fram det i skolan och i formella sammanhang, och det är det man ”borde” säga.</td></tr>
-<tr><td class="sig">Dold<br>prestige</td><td>När ett språkbruk som <mark>inte räknas som fint</mark> ändå ger <b>status inom gruppen</b>: <b>slang, dialekt, svordomar</b>. Det ger tillhörighet och trovärdighet (”cool”), men man pratar sällan om det öppet.</td></tr>
-</table></div>
-<b>Exempel:</b> en elev pratar vårdat med läraren (öppen prestige) men använder slang med kompisarna, där det ger status att prata så (dold prestige).</div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Öppen = scen, dold = bakom scenen.</b> På scenen vill alla låta ”rätt”. Bakom scenen är det gängets språk som ger poäng.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Samma person</b> använder ofta båda. Man växlar efter situation (F2, F11).</li><li>Dold prestige förklarar <b>varför människor behåller dialekt eller slang</b> fast de vet att standardspråket har högre officiell status.</li><li>Det finns också en <b>risk</b>: vissa dialekter och sociolekter kan få <b>lägre status</b> (fördomar), t.ex. i jobbintervjuer.</li><li>Båda krafterna påverkar språkutvecklingen: <b>öppen prestige drar mot standardspråk</b> (dialektutjämning), <b>dold prestige bromsar</b> och skapar nya varianter.</li></ol></div></details>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Öppen prestige</b>: språk som <mark>officiellt</mark> räknas som fint, t.ex. standardspråk.
+<br><b>Dold prestige</b>: språk som <mark>inte</mark> räknas som fint men ger <b>status i gruppen</b>, t.ex. slang och dialekt.
+<br><b>Exempel:</b> vårdat med läraren, slang med kompisarna.</div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Öppen = på scenen, dold = bakom scenen.</b></p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Dold prestige förklarar <b>varför folk behåller slang och dialekt</b> fast standardspråket har högre status.</li><li><b>Öppen prestige drar mot standardspråk, dold prestige bromsar</b> och skapar nytt.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
-<article class="item" id="F11" data-card data-group="sit" data-front="Hur skiljer sig formellt och informellt språkbruk åt? Ge egna exempel." data-code="F11">
+</div>
+
+<article class="item" id="F11" data-card data-group="sit" data-front="Hur skiljer sig formellt och informellt språk? Ge exempel." data-code="F11">
   <div class="num"><b>F11</b>fråga&nbsp;11</div>
   <div class="body">
-    <h3>Hur skiljer sig formellt och informellt språkbruk åt? Ge egna exempel.</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><div class="tbl-wrap"><table class="mini">
-<tr><td class="sig">Formellt</td><td>I <mark>officiella situationer</mark> och i skrift till okända eller överordnade: uppsats, jobbansökan, möte med myndighet, tal. <b>Hela meningar</b>, korrekt grammatik, vårdade ord, ingen eller lite slang.</td></tr>
-<tr><td class="sig">Informellt</td><td>Med <mark>vänner och familj</mark>, i sms och chatt. <b>Talspråkliga former</b>, slang, förkortningar, ofullständiga meningar, ibland svordomar.</td></tr>
-</table></div>
-<b>Samma budskap, tre stilar:</b>
+    <h3>Hur skiljer sig formellt och informellt språk? Ge exempel.</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><b>Formellt</b>: i <mark>officiella situationer</mark> (uppsats, jobbansökan, myndighet). Hela meningar, vårdade ord.
+<br><b>Informellt</b>: med <mark>vänner och familj</mark>, i chatt. Talspråk, slang, förkortningar.
 <ul class="tight">
 <li><i>Formellt:</i> ”Jag skulle vilja boka en tid hos er.”</li>
-<li><i>Neutralt:</i> ”Kan jag få en tid?”</li>
 <li><i>Informellt:</i> ”Fixar du en tid åt mig?”</li>
 </ul></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Skjorta eller mjukisbyxor.</b> Båda är fina kläder, men inte på samma ställe.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Stilen styrs av <b>mottagaren</b> (vän eller okänd?), <b>syftet</b> (be om hjälp eller skoja?) och <b>mediet</b> (tal eller skrift).</li><li>Det finns en skala med flera <b>stilnivåer</b>: högtidligt, vårdat, vardagligt, slang.</li><li>Informellt språk är <b>inte sämre</b>, bara fel på fel plats. En jobbansökan med slang kan verka ointresserad, och ett för formellt språk mot en kompis kan verka kallt.</li><li>Att kunna <b>växla</b> mellan stilarna är en viktig del av språkförmågan.</li></ol><div class="box note"><strong>Skriv dina egna exempel</strong><p>Hitta ett par där du säger <b>samma sak</b> på två sätt, i en situation du själv känner igen (t.ex. ett meddelande till läraren och ett till en kompis), och förklara <b>varför</b> stilen skiljer sig.</p></div></div></details>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Skjorta eller mjukisbyxor.</b></p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li>Stilen beror på <b>mottagare</b>, <b>syfte</b> och om det är <b>tal eller skrift</b>.</li><li>Informellt är <b>inte sämre, bara fel på fel plats</b>. För formellt mot en kompis låter kallt.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
-<article class="item" id="F12" data-card data-group="sit" data-front="Hur har digital kommunikation (sociala medier, chattar) påverkat vårt språkbruk?" data-code="F12">
+<article class="item" id="F12" data-card data-group="sit" data-front="Hur har digital kommunikation påverkat språket?" data-code="F12">
   <div class="num"><b>F12</b>fråga&nbsp;12</div>
   <div class="body">
-    <h3>Hur har digital kommunikation (sociala medier, chattar) påverkat vårt språkbruk?</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back>Det digitala har påverkat språket på flera sätt:
-<ul class="tight">
-<li>Vi <b>skriver mycket mer</b>, och skriver <mark>som vi talar</mark>. Gränsen mellan tal- och skriftspråk suddas ut.</li>
-<li><b>Förkortningar</b> och nya stavningar (”asg”, ”iaf”, ”btw”).</li>
-<li><b>Emojis, gifs och memes</b> ersätter ansiktsuttryck och tonfall.</li>
-<li>Fler <b>engelska lånord</b>, och <b>slang som sprids snabbt</b> över hela världen.</li>
-<li>Olika <b>stil på olika plattformar</b> (Snapchat, skolportal, mejl).</li>
+    <h3>Hur har digital kommunikation påverkat språket?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><ul class="tight">
+<li>Vi skriver mer, och <mark>skriver som vi pratar</mark>.</li>
+<li><b>Förkortningar</b>: ”asg”, ”iaf”, ”btw”.</li>
+<li><b>Emojis och gifs</b> ersätter tonfall och ansiktsuttryck.</li>
+<li>Fler <b>engelska ord</b>, och slang <b>sprids snabbt</b>.</li>
 </ul></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Chatten är talspråk i skrift.</b> Ton och mimik som saknas fylls i med emojis.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Fördelar:</b> mer skrivande, kreativitet, nya uttryckssätt, snabbare kontakt över gränser, och det är lätt att få med humor och känsla.</li><li><b>Nackdelar:</b> <b>missförstånd</b> när tonfall saknas, att formellt och informellt blandas ihop, och en oro för att engelskan tränger undan svenska ord.</li><li><b>Perspektiv:</b> oron att språket ”blir sämre” har funnits i varje generation. Många språkforskare menar att de flesta unga <b>växlar</b> mellan chattspråk och skolspråk, alltså att de bemästrar flera stilar.</li><li><b>Slutsats:</b> digital kommunikation <b>påskyndar språkförändringen</b> och ger oss <b>fler stilar</b>, men kräver att vi väljer rätt stil för mottagaren.</li></ol></div></details>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Chatten är talspråk i skrift.</b></p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Bra:</b> mer skrivande, kreativitet, nya sätt att uttrycka sig.</li><li><b>Dåligt:</b> lätt att missförstå utan tonfall, och formellt och informellt blandas ihop.</li><li>Många språkforskare menar att unga <b>växlar</b> mellan chattspråk och skolspråk utan problem.</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
-<article class="item" id="F13" data-card data-group="sit" data-front="Utvecklas språket till det sämre eller bättre av nya ord, slang och digital kommunikation? Motivera." data-code="F13">
+<article class="item" id="F13" data-card data-group="sit" data-front="Blir språket sämre eller bättre av slang och digital kommunikation?" data-code="F13">
   <div class="num"><b>F13</b>fråga&nbsp;13</div>
   <div class="body">
-    <h3>Utvecklas språket till det sämre eller bättre av nya ord, slang och digital kommunikation? Motivera.</h3>
-    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><p>Åsiktsfråga: <b>ta ställning</b>, ge minst <b>två argument</b>, ett <b>motargument</b> och en <b>slutsats</b>. Exempelsvar:</p>
-<div class="model">Jag tycker inte att språket blir sämre, utan att det <mark>förändras</mark>, vilket språk alltid har gjort. Nya ord och slang ger oss <mark>fler sätt att uttrycka oss</mark>, och unga kan växla mellan chattspråk och skolspråk. Det är också ett sätt att visa tillhörighet. Visst finns risker: man kan missförstå varandra när tonfallet saknas, och man kan glömma att anpassa språket till situationen. Men det är en fråga om att kunna <b>välja rätt stil</b>, inte om att språket blir sämre. Därför ser jag utvecklingen som <mark>bättre, så länge vi också behåller förmågan att skriva vårdat</mark>.</div></div></div>
-    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Förändras ≠ försämras.</b> Förr oroade man sig över radion, tv och till och med boktryckarkonsten. Språket överlevde.</p>
-    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Skillnad på sätt att tänka:</b> språkvård tänker ofta <b>föreskrivande</b> (”så här bör man säga”), medan språkforskare ofta tänker <b>beskrivande</b> (”så här säger folk”).</li><li><b>Argument för ”bättre”:</b> fler uttryckssätt, snabb anpassning, kreativitet, gemenskap, och att språk som inte förändras dör.</li><li><b>Argument för ”sämre”:</b> risk för missförstånd, att ordförrådet blir ensidigt eller att engelska tränger undan svenska ord, och oro för att vårdad skrift får sämre status.</li><li>För att kunna avgöra <b>bättre eller sämre</b> måste du säga <b>efter vilket mått</b>: tydlighet, uttrycksfullhet eller gemenskap?</li><li><b>Slutsats:</b> argumentera för en egen avvägning, t.ex. ”utvecklingen är bra så länge vi lär oss växla mellan stilar”.</li></ol><div class="box note"><strong>Skrivmall för åsiktsfrågor (F4, F5, F13)</strong><p><b>1. Ståndpunkt</b> (”Jag tycker att …”) → <b>2. Argument 1</b> + exempel → <b>3. Argument 2</b> + exempel → <b>4. Motargument</b> (”Å andra sidan …”) → <b>5. Slutsats</b> (”Därför …”).</p></div></div></details>
+    <h3>Blir språket sämre eller bättre av slang och digital kommunikation?</h3>
+    <div class="lvl"><span class="tag tag-e">E-nivå · grunden</span><div class="e-svar" data-back><div class="model">Jag tycker inte att språket blir sämre, det <mark>förändras</mark> som det alltid har gjort. Nya ord ger <mark>fler sätt att uttrycka sig</mark>. Å andra sidan kan man missförstå varandra i chatt. Men det handlar om att <b>välja rätt stil</b>, inte om att språket blir sämre.</div></div></div>
+    <p class="knep" data-back><span class="hand">Minnesknep</span> <b>Förändras ≠ försämras.</b></p>
+    <details class="hi"><summary><span class="when-closed">Högre nivå: utveckla svaret</span><span class="when-open">Dölj högre nivå</span></summary><div class="hi-body"><ol class="chain-n"><li><b>Argument för ”sämre”:</b> missförstånd, engelska tränger undan svenska ord, vårdad skrift får lägre status.</li><li><b>Fördjupa:</b> säg <i>efter vilket mått</i> språket blir bättre eller sämre: tydlighet, uttrycksfullhet eller gemenskap?</li></ol></div></details>
     <div class="lights" role="group" aria-label="Kan du det här?"><span class="lq">Kan du det här?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
   </div>
 </article>
 </section>
 <section class="part" id="begrepp">
-  <div class="part-head"><p class="eyebrow">Ordlista</p><h2>Begrepp</h2><p class="sub">Kan du förklara orden med egna ord?</p><span class="facit">20 begrepp från frågorna</span></div>
-<div class="gk"><span class="hand">Knepet för hela delen</span><p><mark>Sorterar du orden efter vad de handlar om (plats, grupp, ålder, situation) blir de lätta.</mark></p></div>
-<div class="terms"><div class="term" id="b-idiolekt" data-card data-group="begrepp" data-front="Idiolekt" data-code="Begrepp">
-  <h3>Idiolekt</h3><p class="def" data-back>En enskild människas unika sätt att tala.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets fingeravtryck</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-dialekt" data-card data-group="begrepp" data-front="Dialekt" data-code="Begrepp">
-  <h3>Dialekt</h3><p class="def" data-back>Språkvariation som hör ihop med en plats: skillnader i uttal, ordförråd och böjningar.</p><p class="tk" data-back><span class="hand">Knep</span> Dia = plats</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-lokal" data-card data-group="begrepp" data-front="Lokal dialekt" data-code="Begrepp">
-  <h3>Lokal dialekt</h3><p class="def" data-back>Dialekt i ett litet område, t.ex. en by. Idag mest äldre talare.</p><p class="tk" data-back><span class="hand">Knep</span> Trappans nedersta steg</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+<div class="keep">
+  <div class="part-head"><p class="eyebrow">Ordlista</p><h2>Begrepp</h2><span class="facit">Orden som inte har en egen fråga</span></div>
+<div class="terms"><div class="term" id="b-lokal" data-card data-group="begrepp" data-front="Lokal dialekt" data-code="Begrepp">
+  <h3>Lokal dialekt</h3><p class="def" data-back>Dialekt i ett litet område, t.ex. en by.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
 </div><div class="term" id="b-regional" data-card data-group="begrepp" data-front="Regional dialekt" data-code="Begrepp">
-  <h3>Regional dialekt</h3><p class="def" data-back>Dialekt i en större landsdel, t.ex. skånska. Tydliga dialektdrag finns kvar.</p><p class="tk" data-back><span class="hand">Knep</span> Landsdelens språk</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-utjamning" data-card data-group="begrepp" data-front="Dialektutjämning" data-code="Begrepp">
-  <h3>Dialektutjämning</h3><p class="def" data-back>Att skillnaderna mellan dialekterna blir mindre, t.ex. genom flyttning, skola och media.</p><p class="tk" data-back><span class="hand">Knep</span> Rulltrappan nedåt</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-standard" data-card data-group="begrepp" data-front="Standardspråk" data-code="Begrepp">
-  <h3>Standardspråk</h3><p class="def" data-back>Den språkform som anses ”rätt” och används i skolan, nyheterna och officiella sammanhang.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets uniform</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  <h3>Regional dialekt</h3><p class="def" data-back>Dialekt i en landsdel, t.ex. skånska. Dialektord finns kvar.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
 </div><div class="term" id="b-regstandard" data-card data-group="begrepp" data-front="Regionalt standardspråk" data-code="Begrepp">
-  <h3>Regionalt standardspråk</h3><p class="def" data-back>Standardspråk med regional accent (uttal, satsmelodi). Det de flesta svenskar talar idag.</p><p class="tk" data-back><span class="hand">Knep</span> Uniform med lokal brosch</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  <h3>Regionalt standardspråk</h3><p class="def" data-back>Standardspråk med regional accent. Så talar de flesta.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
 </div><div class="term" id="b-neutral" data-card data-group="begrepp" data-front="Neutralt standardspråk" data-code="Begrepp">
-  <h3>Neutralt standardspråk</h3><p class="def" data-back>Svenska utan regionala drag. Ligger nära skriftspråket.</p><p class="tk" data-back><span class="hand">Knep</span> Nyhetsuppläsarens språk</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-sociolekt" data-card data-group="begrepp" data-front="Sociolekt" data-code="Begrepp">
-  <h3>Sociolekt</h3><p class="def" data-back>Språk som hör ihop med social grupp: bakgrund, utbildning, yrke, intressen.</p><p class="tk" data-back><span class="hand">Knep</span> Socio = sällskap</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-kronolekt" data-card data-group="begrepp" data-front="Kronolekt" data-code="Begrepp">
-  <h3>Kronolekt</h3><p class="def" data-back>Språk som hör ihop med åldersgrupp (ungdomar, äldre).</p><p class="tk" data-back><span class="hand">Knep</span> Kronos = tid</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  <h3>Neutralt standardspråk</h3><p class="def" data-back>Svenska utan regional accent, som i nyheterna.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-utjamning" data-card data-group="begrepp" data-front="Dialektutjämning" data-code="Begrepp">
+  <h3>Dialektutjämning</h3><p class="def" data-back>Skillnaderna mellan dialekterna blir mindre.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
 </div><div class="term" id="b-etnolekt" data-card data-group="begrepp" data-front="Etnolekt" data-code="Begrepp">
-  <h3>Etnolekt</h3><p class="def" data-back>Språk som hör ihop med gemensam etnisk bakgrund, t.ex. multietniskt ungdomsspråk.</p><p class="tk" data-back><span class="hand">Knep</span> Etno = folkgrupp</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-slang" data-card data-group="begrepp" data-front="Slang" data-code="Begrepp">
-  <h3>Slang</h3><p class="def" data-back>Informella ord som inte hör hemma i vårdat språk, ofta i en viss grupp. Många försvinner snabbt.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets färskvara</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-lanord" data-card data-group="begrepp" data-front="Lånord" data-code="Begrepp">
-  <h3>Lånord</h3><p class="def" data-back>Ord som lånats in från andra språk, t.ex. cringe (engelska) och wallah (arabiska).</p><p class="tk" data-back><span class="hand">Knep</span> Ordet på språkbyte</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-fackspraak" data-card data-group="begrepp" data-front="Fackspråk" data-code="Begrepp">
-  <h3>Fackspråk</h3><p class="def" data-back>Särskilda ord och uttryck inom ett yrke eller ämne, t.ex. läkares eller juristers.</p><p class="tk" data-back><span class="hand">Knep</span> Yrkets språk</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-oppen" data-card data-group="begrepp" data-front="Öppen prestige" data-code="Begrepp">
-  <h3>Öppen prestige</h3><p class="def" data-back>Status hos språkbruk som samhället officiellt anser fint, t.ex. standardspråk.</p><p class="tk" data-back><span class="hand">Knep</span> På scenen</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-dold" data-card data-group="begrepp" data-front="Dold prestige" data-code="Begrepp">
-  <h3>Dold prestige</h3><p class="def" data-back>Status inom gruppen hos språkbruk som inte räknas som fint, t.ex. slang och dialekt.</p><p class="tk" data-back><span class="hand">Knep</span> Bakom scenen</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-formellt" data-card data-group="begrepp" data-front="Formellt språk" data-code="Begrepp">
-  <h3>Formellt språk</h3><p class="def" data-back>Vårdat språk för officiella situationer: hela meningar, korrekt grammatik, lite slang.</p><p class="tk" data-back><span class="hand">Knep</span> Skjortan</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-informellt" data-card data-group="begrepp" data-front="Informellt språk" data-code="Begrepp">
-  <h3>Informellt språk</h3><p class="def" data-back>Avslappnat språk med vänner och familj: talspråk, slang, förkortningar.</p><p class="tk" data-back><span class="hand">Knep</span> Mjukisbyxorna</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  <h3>Etnolekt</h3><p class="def" data-back>Språk som hör ihop med etnisk bakgrund.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
 </div><div class="term" id="b-kodvaxling" data-card data-group="begrepp" data-front="Kodväxling" data-code="Begrepp">
-  <h3>Kodväxling</h3><p class="def" data-back>Att växla mellan språkstilar (eller språk) beroende på situation och mottagare.</p><p class="tk" data-back><span class="hand">Knep</span> Språkets växellåda</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
-</div><div class="term" id="b-talsprak" data-card data-group="begrepp" data-front="Talspråk och skriftspråk" data-code="Begrepp">
-  <h3>Talspråk och skriftspråk</h3><p class="def" data-back>Talspråk är det vi säger (ofta ofullständigt och informellt), skriftspråk det vi skriver (mer formellt). Digital kommunikation blandar dem.</p><p class="tk" data-back><span class="hand">Knep</span> Chatten = tal i skrift</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+  <h3>Kodväxling</h3><p class="def" data-back>Att växla stil eller språk efter situation.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
+</div><div class="term" id="b-lanord" data-card data-group="begrepp" data-front="Lånord" data-code="Begrepp">
+  <h3>Lånord</h3><p class="def" data-back>Ord från andra språk, t.ex. cringe.</p><div class="lights" role="group" aria-label="Kan du ordet?"><span class="lq">Kan du ordet?</span><button type="button" data-v="g" aria-pressed="false"><i></i>Kan</button><button type="button" data-v="y" aria-pressed="false"><i></i>Osäker</button><button type="button" data-v="r" aria-pressed="false"><i></i>Kan inte</button></div>
 </div></div>
+</div>
 </section>
 
 <section class="part" id="kvallen">
-  <div class="part-head"><p class="eyebrow">★ Sista kvällen</p><h2>Kvällen före provet</h2><p class="sub">Kan du förklara varje ruta högt på 20 sekunder? Då är du redo.</p></div>
+  <div class="part-head"><p class="eyebrow">★ Sista kvällen</p><h2>Kvällen före provet</h2><p class="sub">Kan du förklara varje ruta högt? Då är du redo.</p></div>
 
-<h3 class="h-mid">Lekt-familjen: vad hör ihop med vad?</h3>
 <div class="tbl-wrap"><table class="mini">
-<tr><td class="sig">Idiolekt</td><td>Du, din personliga röst. Summan av allt nedan.</td></tr>
-<tr><td class="sig">Dialekt</td><td><b>Plats.</b> Lokal → regional → regionalt standardspråk → neutralt standardspråk. Dialektutjämning drar nedåt.</td></tr>
-<tr><td class="sig">Sociolekt</td><td><b>Social grupp.</b> Yrke, utbildning, intressen. Etnolekt är en sort.</td></tr>
-<tr><td class="sig">Kronolekt</td><td><b>Ålder.</b> Ungdomar, äldre, generationer.</td></tr>
+<tr><td class="sig">Idiolekt</td><td><b>Du.</b> Summan av allt nedan.</td></tr>
+<tr><td class="sig">Dialekt</td><td><b>Plats.</b> Lokal → regional → regionalt standardspråk → neutralt. Utjämning drar nedåt.</td></tr>
+<tr><td class="sig">Sociolekt</td><td><b>Grupp.</b> Yrke, utbildning, intressen. Etnolekt är en sort.</td></tr>
+<tr><td class="sig">Kronolekt</td><td><b>Ålder.</b> Slang är en del av den.</td></tr>
 </table></div>
 
 <div class="hooks">
-  <div class="k-e"><b>Språkets fingeravtryck</b>Idiolekt: unik, formad av plats och sällskap.</div>
-  <div class="k-e"><b>Klädkod</b>Du anpassar språket efter situation och mottagare.</div>
-  <div class="k-e"><b>Dialekttrappan</b>By → landsdel → accent → ingen accent. Utjämning = rulltrappan.</div>
-  <div class="k-e"><b>Bevara = dokumentera + använda</b>Dialekter: kultur och identitet, men språk lever.</div>
-  <div class="k-e"><b>Plats, sällskap, tid</b>Dialekt, sociolekt, kronolekt.</div>
-  <div class="k-e"><b>Färskvara</b>Slang: informell, kommer och går, lån, nya betydelser, nybildningar.</div>
-  <div class="k-e"><b>”Brukar”, inte ”är”</b>Kön: tendenser, och andra faktorer är viktigare.</div>
-  <div class="k-e"><b>Scen och bakom scenen</b>Öppen prestige = standard. Dold prestige = gängets språk.</div>
-  <div class="k-e"><b>Skjorta och mjukisbyxor</b>Formellt och informellt: rätt stil för rätt tillfälle.</div>
-  <div class="k-e"><b>Tal i skrift</b>Chatt: förkortningar, emojis, lån, snabb slang.</div>
-  <div class="k-h"><b>Förändras ≠ försämras</b>Språk har alltid förändrats. Välj rätt stil.</div>
-  <div class="k-h"><b>Variationen flyttar</b>Från plats (dialekt) till grupp och ålder (sociolekt, kronolekt).</div>
-  <div class="k-h"><b>Båda prestigerna</b>Öppen drar mot standard. Dold bromsar och skapar nytt.</div>
+  <div class="k-e"><b>Fingeravtryck</b>Idiolekt</div>
+  <div class="k-e"><b>Klädkod</b>Anpassa språket efter mottagaren</div>
+  <div class="k-e"><b>Dialekttrappan</b>By → landsdel → accent → ingen accent</div>
+  <div class="k-e"><b>Färskvara</b>Slang: lån, ny betydelse, nya ord</div>
+  <div class="k-e"><b>”Brukar”, inte ”är”</b>Språk och kön</div>
+  <div class="k-e"><b>Scen och bakom scenen</b>Öppen och dold prestige</div>
+  <div class="k-e"><b>Skjorta och mjukisbyxor</b>Formellt och informellt</div>
+  <div class="k-e"><b>Förändras ≠ försämras</b>Digitalt språk och slang</div>
 </div>
 
 <div class="two">
-  <div class="panel"><h3>Svarsmall för åsiktsfrågor</h3>
+  <div class="panel"><h3>Svarsmall för åsiktsfrågor (4, 5, 13)</h3>
     <ul class="checks">
       <li><b>Ståndpunkt</b>: ”Jag tycker att …”</li>
-      <li><b>Två argument</b> med varsitt exempel</li>
+      <li><b>Två argument</b> med exempel</li>
       <li><b>Motargument</b>: ”Å andra sidan …”</li>
-      <li><b>Rätt begrepp</b>: sociolekt, kronolekt, dialektutjämning, prestige</li>
       <li><b>Slutsats</b>: ”Därför …”</li>
+      <li>Använd <b>begreppen</b>: sociolekt, dialektutjämning, prestige …</li>
     </ul></div>
-  <div class="panel"><h3>Ord som visar att du tänker</h3>
-    <p class="signal"><span>eftersom</span><span>vilket leder till</span><span>därför</span><span>å ena sidan</span><span>å andra sidan</span><span>däremot</span><span>till exempel</span><span>samtidigt</span><span>i slutändan</span></p>
-    <p class="muted small">Frågorna 4, 5 och 13 är åsiktsfrågor. Det är där högre betyg avgörs.</p></div>
 </div>
-  <p class="intro">Lycka till! Du kan redan mer än du tror, nu ska du bara plocka fram det.</p>
+  <p class="intro">Lycka till!</p>
 </section>
 
-<p class="foot">Byggd från instuderingsfrågorna 1–13 till ”Olika sidor av språket”. Svaren är exempelsvar och förklaringar av begreppen; jag har inte haft tillgång till läroboken, så kolla alltid mot <b>bokens egna definitioner</b> och använd dem om de skiljer sig. Skriv svaren med egna ord. Du får tycka vad du vill i åsiktsfrågorna.</p>
+<p class="foot">Byggd från instuderingsfrågorna 1–13 till ”Olika sidor av språket”. Läroboken har inte funnits till hands, så kolla definitionerna mot boken. Skriv svaren med egna ord.</p>
 </div>
 </main>
 
